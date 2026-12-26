@@ -220,7 +220,7 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
 <div class="meta"><span class="pill">📅 令和9年4月4日（日）</span><span class="pill">📍 小松末広体育館</span></div>
 </div></header>
 <nav aria-label="大会メニュー"><button class="active" data-tab="guidelines">大会要項</button><button data-tab="matches">対戦表</button><button data-tab="league">予選リーグ</button><button data-tab="standings">予選順位</button><button data-tab="final">決勝トーナメント</button><button data-tab="place58">5位～8位決定戦</button><button data-tab="place912">9位～12位決定戦</button><button data-tab="place1316">13位～16位決定戦</button></nav>
-<main class="wrap"><div class="sample-data-banner">SAMPLE DATA｜対戦・得点・順位はすべて仮設定です</div>
+
 <section class="panel active" id="guidelines"><h2 class="section-title">大会要項</h2><div class="card hero-card"><div><div class="date">2027.04.04 SUN</div><h2>第２回 九谷杯</h2><div style="color:var(--muted)">小松末広体育館（石川県小松市末広町72番地）</div></div><span class="status">SPRING CUP</span></div><div class="card"><h3>当日スケジュール</h3><div class="table-wrap"><table class="schedule-table"><thead><tr><th>時刻</th><th>内容</th></tr></thead><tbody><tr><td>7:40～8:00</td><td>開場・受付</td></tr><tr><td>8:00～8:15</td><td>アリーナ練習 グループ A</td></tr><tr><td>8:15～8:30</td><td>アリーナ練習 グループ B</td></tr><tr><td>8:10～8:20</td><td>審判会議</td></tr><tr><td>8:20～8:30</td><td>監督会議</td></tr><tr><td>8:40～8:50</td><td>開会式</td></tr><tr><td>9:00～</td><td>予選リーグ開始</td></tr><tr><td>12:00～12:40</td><td>昼休憩</td></tr><tr><td>13:30～13:40</td><td>予選集計・順位確定</td></tr><tr><td>13:40～</td><td>決勝トーナメント開始</td></tr><tr><td>16:20</td><td>閉会式</td></tr><tr><td>17:00</td><td>完全撤収</td></tr></tbody></table></div></div><div class="card"><h3>特記事項</h3>
 <p>駐車場は周辺の施設駐車場をご利用ください。</p>
 <p>お弁当をご注文されているチームは、受付時もしくは受取の際に集金いたします。</p>
@@ -404,7 +404,7 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
 <footer><div class="wrap">第２回 九谷杯<br/>SPRING DODGEBALL CUP · 2027.04.04<div style="margin-top:14px"><button id="adminLoginBtn" type="button">運営ログイン</button></div></div></footer>
 <script>
 
-const API_DEFAULT = "";
+const API_DEFAULT = "https://script.google.com/macros/s/AKfycbw1PybubbBiHoqXfixqHwX9djwy3rqQH2X5G1OsO80iSIGYMIizBQdfOmgvout-DMEt/exec";
 const DATA_KEY = "kutaniCupResultsV2";
 let matchRecords = [];
 let results = {};
@@ -912,38 +912,16 @@ document.getElementById('adminKey').value='';
 buildRecords();
 results={};
 
-function seedDemoResults(){
-  let seed=20270404;
-  const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296;};
-  const score=()=>Math.floor(rnd()*12);
-  matchRecords.filter(m=>m.phase==='prelim').forEach(m=>{
-    let a=score(),b=score(); if(a===b)b=(b+1)%12;
-    results[m.id]={teamA:m.a,teamB:m.b,scoreA:a,scoreB:b,insideA:score(),insideB:score(),status:'終了'};
-  });
-  renderLeagueAndStandings();
-  const pending=matchRecords.filter(m=>m.phase==='bracket');
-  for(let pass=0;pass<10;pass++){
-    let progressed=false;
-    pending.forEach(m=>{
-      if(results[m.id])return;
-      const card=document.querySelector('.bracket-match[data-match="'+m.id+'"]');
-      if(!card)return;
-      const rows=[...card.querySelectorAll('.bracket-team')];
-      const names=rows.map(row=>row.dataset.teamName||row.textContent.trim());
-      if(names.length!==2||names.some(n=>!n||/勝者|敗者|予選\d+位|準決勝/.test(n)))return;
-      let a=score(),b=score();if(a===b)b=(b+1)%12;
-      results[m.id]={teamA:names[0],teamB:names[1],scoreA:a,scoreB:b,insideA:score(),insideB:score(),status:'終了'};
-      refreshBrackets();progressed=true;
-    });
-    if(!progressed)break;
-  }
-  refreshBrackets();updatePublic();renderSchedule();renderAdmin();
-}
 
-seedDemoResults();
-localStorage.setItem(DATA_KEY,JSON.stringify(results));
 renderAdmin();updatePublic();renderSchedule();renderMobileStandings();
 if(document.getElementById('apiUrl').value) setTimeout(connectAndLoad,250);
+// 公開サイトは30秒ごとに最新結果を取得する。
+// 運営者が入力画面を開いている間は取得を止める。
+setInterval(() => {
+  if (!adminUnlocked) {
+    connectAndLoad();
+  }
+}, 30000); 
 if(location.hash && location.hash!=='#admin') showPanel(location.hash.slice(1),false);
 window.addEventListener('resize',()=>{document.querySelectorAll('.bracket-board').forEach(drawBracketLines);renderBracketVisuals();});
 window.addEventListener('load',()=>setTimeout(()=>document.querySelectorAll('.bracket-board').forEach(drawBracketLines),100));
