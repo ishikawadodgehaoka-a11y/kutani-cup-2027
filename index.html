@@ -2,24 +2,25 @@
 
 <html lang="ja">
 <head>
+<meta name="kutani-version" content="19">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="#9d4267" name="theme-color"/>
+<meta content="#522044" name="theme-color"/>
 <title>第２回 九谷杯｜春季ドッジボール大会</title>
 <style>
-:root{--ink:#493b45;--muted:#887783;--rose:#d9829b;--rose-deep:#a94f70;--petal:#f8e6ec;--cream:#fffaf7;--leaf:#7b9b79;--leaf-pale:#edf4eb;--line:#ead8df;--plum:#76566d;--gold:#d6aa72}
+:root{--ink:#3f303a;--muted:#796b75;--rose:#cf6488;--rose-deep:#963657;--petal:#f4d8e2;--cream:#fffaf7;--leaf:#718f70;--leaf-pale:#e9f1e7;--line:#e5c7d2;--plum:#65445d;--gold:#c99a5e}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#fff7f8 0%,#fffaf6 42%,#f8f7f1 100%);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}
-header{position:relative;overflow:hidden;color:#fff;padding:34px 18px 30px;background:linear-gradient(125deg,#a94f70 0%,#d9829b 54%,#e8b5be 100%);border-bottom:5px solid #e8c7a2}
+header{position:relative;overflow:hidden;color:#fff;padding:34px 18px 30px;background:linear-gradient(125deg,#87304f 0%,#bd5278 54%,#df91a8 100%);border-bottom:5px solid #e8c7a2}
 header:before,header:after{content:"✿";position:absolute;color:#fff7f8;opacity:.22;font-size:150px;line-height:1;pointer-events:none}header:before{right:4%;top:-30px}header:after{right:25%;bottom:-80px;font-size:210px}
 .wrap{max-width:1120px;margin:auto;position:relative}.eyebrow{font-size:12px;letter-spacing:.2em;color:#fff1f4;font-weight:800}h1{font-family:"Noto Serif JP",serif;font-size:clamp(30px,6vw,52px);line-height:1.15;margin:10px 0 8px;letter-spacing:.06em;text-shadow:0 2px 12px #75374a33}.sub{color:#fff4f6;font-size:14px}.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid #ffffff70;background:#ffffff20;border-radius:999px;padding:7px 12px;font-size:13px;backdrop-filter:blur(4px)}
-nav{background:#fffdfdE8;backdrop-filter:blur(12px);position:sticky;top:0;z-index:5;box-shadow:0 3px 16px #8d526010;display:flex;overflow:auto;border-bottom:1px solid var(--line)}nav button{border:0;background:none;padding:15px 17px;white-space:nowrap;font-weight:750;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent}nav button.active{color:var(--rose-deep);border-color:var(--rose)}main{padding:26px 14px 56px}.panel{display:none}.panel.active{display:block}.section-title{display:flex;align-items:center;gap:10px;margin:4px 0 17px;font-size:22px;color:var(--plum);font-family:"Noto Serif JP",serif}.section-title:before{content:"";width:6px;height:25px;background:linear-gradient(var(--rose),var(--gold));border-radius:5px}
-.card{background:#fffdfd;border:1px solid var(--line);border-radius:18px;padding:19px;margin-bottom:16px;box-shadow:0 8px 24px #8d52600c}.hero-card{background:linear-gradient(115deg,#fff 0%,#fff1f4 62%,#f5f7ed 100%);display:flex;justify-content:space-between;gap:16px;align-items:center;border-color:#efd4dc}.date{font-weight:850;color:var(--rose-deep);font-size:14px}.hero-card h2{margin:7px 0;font-family:"Noto Serif JP",serif;font-size:25px}.status{font-size:12px;color:#835d39;background:#fff0d9;padding:7px 11px;border-radius:999px;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.stat{background:linear-gradient(145deg,#fff,#fff7f8);border:1px solid var(--line);border-radius:15px;padding:15px}.stat b{display:block;font-size:23px;color:var(--rose-deep)}.stat span{font-size:12px;color:var(--muted)}
-.notice{background:#fff5f7;border:1px solid #efced8;border-radius:13px;padding:13px 15px;color:#805466;font-size:13px;line-height:1.7}.match{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;text-align:center}.team{font-weight:750}.score{font-size:23px;font-weight:850;color:var(--rose-deep);white-space:nowrap}.match small{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}.table-wrap{overflow:auto;border-radius:12px}table{border-collapse:separate;border-spacing:0;width:100%;min-width:520px;background:#fff}th,td{padding:11px 9px;border-bottom:1px solid #f0e2e7;border-right:1px solid #f4e9ec;text-align:center;font-size:13px}th{background:#f9eaf0;color:#79566a;font-weight:800}tr:last-child td,tr:last-child th{border-bottom:0}th:first-child,td:first-child{border-left:1px solid #f4e9ec}.empty{text-align:center;padding:26px 12px;color:var(--muted);font-size:14px}
-.timeline{min-width:760px}.timeline th:first-child,.timeline td:first-child{position:sticky;left:0;z-index:2;background:#f8edf1}.timeline td{height:58px;vertical-align:middle}.timeline .time{font-weight:850;color:var(--rose-deep);white-space:nowrap}.court-head-a{background:#f4e2e9!important}.court-head-b{background:#eaf1e7!important}.court-cell-a{background:#fffafb}.court-cell-b{background:#fbfdf9}.game{display:block;font-weight:800;color:var(--plum)}.game small{display:block;color:var(--muted);font-weight:500;margin-top:3px}.matrix{min-width:1180px}.league-matrix-wrap{overflow-x:auto!important;max-width:100%;-webkit-overflow-scrolling:touch}.league-matrix-wrap .matrix{min-width:1180px;width:max-content}.league-matrix-wrap th,.league-matrix-wrap td{white-space:nowrap}.matrix th,.matrix td{padding:7px 5px;font-size:11px}.matrix th:first-child,.matrix td:first-child{position:sticky;left:0;background:#f8edf1;z-index:1}.matrix .sum{background:#f4f7ed;font-weight:800;color:#5f795d}.matrix .diagonal{background:#f7f1f4;color:#a89aa2;font-weight:800}.matrix .not-scheduled{color:#d7cbd1}.matrix .scheduled{background:#fff8e9;color:#987344;font-weight:750}.matrix .matrix-win{background:#eaf4eb;color:#397849;font-weight:950}.matrix .matrix-loss{background:#f9edf1;color:#a35b75;font-weight:950}.matrix .matrix-draw{background:#fff5df;color:#9a783e;font-weight:950}.matrix{table-layout:fixed;width:1520px;min-width:1520px}.matrix col.matrix-team-name-col{width:150px}.matrix col.matrix-opponent-col{width:54px}.matrix col.matrix-total-col{width:62px}.matrix th,.matrix td{overflow:hidden;text-overflow:clip;text-align:center;vertical-align:middle}.matrix .not-scheduled{color:#d9829b;font-size:15px;background:#fff7fa}.bracket{display:grid;grid-template-columns:repeat(4,minmax(160px,1fr));gap:14px;overflow-x:auto;padding:8px 2px 14px}.bracket-col{min-width:160px;display:flex;flex-direction:column;justify-content:space-around;gap:14px}.bracket-col h4{color:var(--rose-deep);font-size:13px;text-align:center;margin:0 0 5px}.bracket-match{position:relative;background:#fff;border:1px solid #e8cbd5;border-radius:10px;box-shadow:0 3px 10px #8952670b;overflow:visible}.bracket-match .match-no{display:block;padding:5px 9px;background:#f9edf1;color:#9b5a72;font-size:10px;font-weight:850;border-radius:9px 9px 0 0}.bracket-team{padding:8px 10px;font-size:12px;font-weight:700;border-top:1px solid #f2e4e9;min-height:34px}.bracket-team:first-of-type{border-top:0}.bracket-col:not(:last-child) .bracket-match:after{content:"";position:absolute;right:-15px;top:50%;width:14px;border-top:1px solid #d9a8b8}.bracket-col:not(:first-child) .bracket-match:before{content:"";position:absolute;left:-15px;top:50%;width:14px;border-top:1px solid #d9a8b8}.bracket-col .spacer{flex:1}.muted{color:var(--muted);font-size:12px}.rule-list li{margin:8px 0}footer{background:#76566d;color:#fff0f4;text-align:center;padding:24px 14px;font-size:12px}
+nav{background:#fffafceF;backdrop-filter:blur(12px);position:sticky;top:0;z-index:5;box-shadow:0 3px 16px #8d526010;display:flex;overflow:auto;border-bottom:1px solid var(--line)}nav button{border:0;background:none;padding:15px 17px;white-space:nowrap;font-weight:750;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent}nav button.active{color:var(--rose-deep);border-color:var(--rose-deep);background:linear-gradient(180deg,#fff8fb,#f8e5ed)}nav button:hover{color:var(--rose-deep);background:#fff4f7}main{padding:26px 14px 56px}.panel{display:none}.panel.active{display:block}.section-title{display:flex;align-items:center;gap:10px;margin:4px 0 17px;font-size:22px;color:var(--plum);font-family:"Noto Serif JP",serif}.section-title:before{content:"";width:6px;height:25px;background:linear-gradient(var(--rose-deep),var(--gold));border-radius:5px}.card{transition:box-shadow .2s,border-color .2s}.card:hover{border-color:#d9a8ba;box-shadow:0 12px 30px #71364d16}
+.card{background:#fffdfd;border:1px solid var(--line);border-radius:18px;padding:19px;margin-bottom:16px;box-shadow:0 10px 28px #71364d12}.hero-card{background:linear-gradient(115deg,#fff 0%,#fff1f4 62%,#f5f7ed 100%);display:flex;justify-content:space-between;gap:16px;align-items:center;border-color:#efd4dc}.date{font-weight:850;color:var(--rose-deep);font-size:14px}.hero-card h2{margin:7px 0;font-family:"Noto Serif JP",serif;font-size:25px}.status{font-size:12px;color:#835d39;background:#fff0d9;padding:7px 11px;border-radius:999px;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.stat{background:linear-gradient(145deg,#fff,#fff7f8);border:1px solid var(--line);border-radius:15px;padding:15px}.stat b{display:block;font-size:23px;color:var(--rose-deep)}.stat span{font-size:12px;color:var(--muted)}
+.notice{background:#fff5f7;border:1px solid #efced8;border-radius:13px;padding:13px 15px;color:#805466;font-size:13px;line-height:1.7}.match{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;text-align:center}.team{font-weight:750}.score{font-size:23px;font-weight:850;color:var(--rose-deep);white-space:nowrap}.match small{display:block;color:var(--muted);font-size:11px;margin-bottom:5px}.table-wrap{overflow:auto;border-radius:12px}table{border-collapse:separate;border-spacing:0;width:100%;min-width:520px;background:#fff}th,td{padding:11px 9px;border-bottom:1px solid #f0e2e7;border-right:1px solid #f4e9ec;text-align:center;font-size:13px}th{background:#f4dce5;color:#713b55;font-weight:850}tr:last-child td,tr:last-child th{border-bottom:0}th:first-child,td:first-child{border-left:1px solid #f4e9ec}.empty{text-align:center;padding:26px 12px;color:var(--muted);font-size:14px}
+.timeline{min-width:760px}.timeline th:first-child,.timeline td:first-child{position:sticky;left:0;z-index:2;background:#f8edf1}.timeline td{height:58px;vertical-align:middle}.timeline .time{font-weight:850;color:var(--rose-deep);white-space:nowrap}.court-head-a{background:#f4e2e9!important}.court-head-b{background:#eaf1e7!important}.court-cell-a{background:#fffafb}.court-cell-b{background:#fbfdf9}.game{display:block;font-weight:800;color:var(--plum)}.game small{display:block;color:var(--muted);font-weight:500;margin-top:3px}.matrix{min-width:1180px}.league-matrix-wrap{overflow-x:auto!important;max-width:100%;-webkit-overflow-scrolling:touch}.league-matrix-wrap .matrix{min-width:1180px;width:max-content}.league-matrix-wrap th,.league-matrix-wrap td{white-space:normal}.league-matrix-wrap thead th{height:64px;line-height:1.25;overflow-wrap:anywhere;padding:7px 3px}.league-matrix-wrap tbody th{background:#f4dce5;color:#823a59;min-width:150px}.matrix .diagonal{background:#f4dce5;color:#823a59;font-weight:900}.matrix th,.matrix td{padding:7px 5px;font-size:11px}.matrix th:first-child,.matrix td:first-child{position:sticky;left:0;background:#f8edf1;z-index:1}.matrix .sum{background:#f4f7ed;font-weight:800;color:#5f795d}.matrix .diagonal{background:#f7f1f4;color:#a89aa2;font-weight:800}.matrix .not-scheduled{color:#d7cbd1}.matrix .scheduled{background:#fff8e9;color:#987344;font-weight:750}.matrix .matrix-win{background:#eaf4eb;color:#397849;font-weight:950}.matrix .matrix-loss{background:#f9edf1;color:#a35b75;font-weight:950}.matrix .matrix-draw{background:#fff5df;color:#9a783e;font-weight:950}.matrix{table-layout:fixed;width:1616px;min-width:1616px}.matrix col.matrix-team-name-col{width:150px}.matrix col.matrix-opponent-col{width:60px}.matrix col.matrix-total-col{width:62px}.matrix th,.matrix td{overflow:hidden;text-overflow:clip;text-align:center;vertical-align:middle}.matrix .not-scheduled{color:#d9829b;font-size:15px;background:#fff7fa}.bracket{display:grid;grid-template-columns:repeat(4,minmax(160px,1fr));gap:14px;overflow-x:auto;padding:8px 2px 14px}.bracket-col{min-width:160px;display:flex;flex-direction:column;justify-content:space-around;gap:14px}.bracket-col h4{color:var(--rose-deep);font-size:13px;text-align:center;margin:0 0 5px}.bracket-match{position:relative;background:#fff;border:1px solid #e8cbd5;border-radius:10px;box-shadow:0 3px 10px #8952670b;overflow:visible}.bracket-match .match-no{display:block;padding:5px 9px;background:#f9edf1;color:#9b5a72;font-size:10px;font-weight:850;border-radius:9px 9px 0 0}.bracket-team{padding:8px 10px;font-size:12px;font-weight:700;border-top:1px solid #f2e4e9;min-height:34px}.bracket-team:first-of-type{border-top:0}.bracket-col:not(:last-child) .bracket-match:after{content:"";position:absolute;right:-15px;top:50%;width:14px;border-top:1px solid #d9a8b8}.bracket-col:not(:first-child) .bracket-match:before{content:"";position:absolute;left:-15px;top:50%;width:14px;border-top:1px solid #d9a8b8}.bracket-col .spacer{flex:1}.muted{color:var(--muted);font-size:12px}.rule-list li{margin:8px 0}footer{background:#76566d;color:#fff0f4;text-align:center;padding:24px 14px;font-size:12px}
 @media(max-width:760px){.bracket{grid-template-columns:repeat(4,175px)}.grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){nav button{padding:13px 12px;font-size:13px}.grid{grid-template-columns:1fr 1fr}.hero-card{align-items:flex-start;flex-direction:column}.card{padding:14px}}
 
-.team-list{min-width:420px}.team-list td,.team-list th{padding:9px 12px}
+.team-list{min-width:420px}.desktop-wide table{table-layout:fixed;min-width:980px}.desktop-wide th:nth-child(1),.desktop-wide td:nth-child(1){width:58px}.desktop-wide th:nth-child(2),.desktop-wide td:nth-child(2){width:170px}.desktop-wide th:nth-child(n+3),.desktop-wide td:nth-child(n+3){width:125px}.desktop-wide th{white-space:normal;line-height:1.35;overflow-wrap:anywhere}.desktop-wide td{white-space:normal}.team-list td,.team-list th{padding:9px 12px}
 .timeline th:nth-child(2),.timeline td.game-count{width:88px;text-align:center;font-weight:800;color:var(--rose-deep);background:#fff5f7;white-space:nowrap}
 .timeline td.game-count{font-size:11px;line-height:1.8}
 #final .card,.panel[id^="place"] .card{overflow-x:auto}\n.bracket-board{position:relative;display:grid;grid-template-columns:repeat(4,minmax(190px,1fr));gap:34px;min-width:880px;padding:12px 4px 18px;isolation:isolate}
@@ -41,6 +42,19 @@ nav{background:#fffdfdE8;backdrop-filter:blur(12px);position:sticky;top:0;z-inde
 .third-place-box h4{margin:0 0 5px;text-align:center;color:var(--rose-deep);font-size:13px}
 .third-place-box .muted{text-align:center;margin:0 0 8px}
 @media(max-width:760px){.third-place-box{grid-column:4;grid-row:2;min-width:190px}}
+
+.third-place-card{overflow-x:auto!important;overflow-y:hidden!important}
+.third-place-heading{margin:0 0 5px;color:var(--plum)}
+.third-place-board{position:relative;display:grid;grid-template-columns:minmax(210px,1fr) minmax(230px,1fr) 110px;align-items:center;gap:44px;min-width:650px;padding:20px 12px 24px}
+.third-place-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
+.third-place-entrants,.third-place-final,.third-place-winner{position:relative;z-index:1}
+.third-place-entrants h4,.third-place-final h4{margin:0 0 12px;text-align:center;color:var(--rose-deep);font-size:13px}
+.third-place-entrants{display:flex;flex-direction:column;gap:30px}
+.third-place-entrant{display:flex;align-items:center;min-height:52px;padding:12px 14px;background:#fff;border:1px solid #e6cbd4;border-radius:10px;box-shadow:0 4px 12px #89526712;font-weight:800;font-size:13px}
+.third-place-winner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:76px;border:2px solid #d77b86;border-radius:12px;background:#fff0f1;color:#b42332;text-align:center}
+.third-place-winner span{font-size:11px;font-weight:700}.third-place-winner strong{font-size:22px}
+@media(max-width:760px){.third-place-board{grid-template-columns:210px 230px 100px;min-width:650px;gap:30px}}
+
 
 @media(max-width:760px){.bracket-board{grid-template-columns:repeat(4,190px);gap:28px;min-width:850px}.bracket-col{gap:18px}}
 
@@ -108,9 +122,9 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
 .schedule-slot-head{display:flex;align-items:center;gap:10px;margin-bottom:11px;padding-bottom:9px;border-bottom:1px solid #f0dce5}
 .schedule-slot-head time{font-size:18px;font-weight:900;color:#75405f;font-variant-numeric:tabular-nums}
 .schedule-slot-head span{font-size:12px;font-weight:900;letter-spacing:.06em;color:#9d4267;background:#f9e8f0;border-radius:99px;padding:5px 11px}
-.schedule-courts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+.schedule-court-heads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:4px 0 8px}.schedule-court-heads span{display:block;text-align:center;padding:8px 10px;border-radius:10px;font-size:12px;font-weight:900;letter-spacing:.08em;color:#873b5b;background:linear-gradient(135deg,#f5dce5,#fbeef3);border:1px solid #e7bdcc}.schedule-court-heads span:nth-child(2){color:#526d50;background:linear-gradient(135deg,#e8f0e4,#f4f7ef);border-color:#d6e2d0}.schedule-courts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
 .court-result{border:1px solid #efdee6;border-radius:12px;background:#fff;padding:10px;min-width:0}
-.court-result-label{font-size:11px;font-weight:900;color:#8c5574;margin-bottom:7px}
+.court-result-label{display:none}
 .schedule-teams{display:grid;gap:5px}
 .schedule-team{display:grid;grid-template-columns:43px minmax(0,1fr) auto;align-items:center;gap:7px;min-height:36px;padding:7px 8px;border-radius:9px;background:#faf7f9}
 .schedule-team.is-winner{background:#eaf4eb;border:1px solid #cfe2d1}
@@ -173,63 +187,388 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
 }
 
 
-/* Proper left-to-right tournament tree, inspired by the supplied reference */
-.bracket-visual{display:none;width:100%;margin:8px 0 14px}
-.bracket-visual svg{display:block;width:100%;height:auto;overflow:visible}
-.bracket-visual .connector{fill:none;stroke:#d9d5c9;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.bracket-visual .connector.won{stroke:#bf315d;stroke-width:4}
-.bracket-visual .match-card{fill:#fff;stroke:#d9cbd2;stroke-width:1.3}
-.bracket-visual .match-card.finished{stroke:#c77a96}
-.bracket-visual .match-head{fill:#f8eaf0}
+/* Unified left-to-right bracket graphic v6: aligned champion, unified placement cards */
+.bracket-visual{display:block!important;width:100%;margin:8px 0 14px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding:4px 0 10px}
+.bracket-visual svg{display:block;width:100%;height:auto;overflow:visible;min-width:680px}
+.bracket-visual .connector{fill:none;stroke:#c9b7bf;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.bracket-visual .connector.won{stroke:#d62839;stroke-width:4.2}
+.bracket-visual .match-card{fill:#fff;stroke:#d9b9c6;stroke-width:1.4}.bracket-visual .match-card.finished{stroke:#c77a96;stroke-width:1.8}
+.bracket-visual .match-card.finished{stroke:#c77a96;stroke-width:1.8}
+.bracket-visual .match-head{fill:#f4dce5}
 .bracket-visual .match-title{font-size:10px;font-weight:800;fill:#92516f}
-.bracket-visual .team-name{font-size:11px;fill:#493b45}
-.bracket-visual .team-name.winner{font-weight:900;fill:#873a5b}
+.bracket-visual .team-name{font-size:11px;fill:#493b45}.bracket-visual .outcome-label{font-size:8px;font-weight:900;fill:#9a7182}.bracket-visual .outcome-label.winner{fill:#b42332}
+.bracket-visual .team-name.winner{font-weight:900;fill:#c51f38}
 .bracket-visual .team-score{font-size:11px;font-weight:900;fill:#fff}
-.bracket-visual .score-bg{fill:#176b45}
+.bracket-visual .score-bg{fill:#315c78}
 .bracket-visual .score-bg.pending{fill:#b9b0b4}
 .bracket-visual .round-label{font-size:12px;font-weight:900;fill:#73425f}
 .bracket-visual .champion-box{fill:#9d4267;stroke:#e3bd8b;stroke-width:2}
 .bracket-visual .champion-text{fill:#fff;font-size:12px;font-weight:900}
+.bracket-board{display:none!important}
 @media(max-width:760px){
  .bracket-visual{display:block!important}
- .bracket-visual svg{width:100%;max-width:100%}
- .bracket-board{display:none!important}
+ .bracket-visual svg{min-width:680px;max-width:none}
 }
 
 .team-abbr{display:inline-block;padding:3px 9px;border-radius:999px;background:#f8e6ec;color:#a94f70;font-weight:800;font-size:.88em;white-space:nowrap}.sample-data-banner{margin:12px 0;padding:10px 14px;border:1px solid #e8b7c8;border-radius:12px;background:#fff0f4;color:#93435f;font-weight:800;text-align:center}\n
-/* Mobile reliability: use the same live HTML bracket on phones instead of the
-   separately generated miniature SVG. Keep the board horizontally scrollable. */
+
+/* v15: court-colour accents, compact scoreboard, and true team-level bracket lines */
+#matches>.card{padding:18px;background:#fff8f7;border-color:#edcfd9}
+#matches .schedule-list{gap:20px}
+.schedule-court-heads{gap:12px;margin:0}
+.schedule-court-heads span{background:#a63560;color:#fff;border:0;border-radius:10px;padding:12px 8px;font-size:15px;letter-spacing:.05em;box-shadow:0 3px 0 #752443}
+.schedule-court-heads span:nth-child(2){background:#387b69;color:#fff;box-shadow:0 3px 0 #245b4b}
+.schedule-phase{display:flex;align-items:center;gap:10px;margin:9px 0 0;font-size:16px;letter-spacing:.05em;color:#65374d;text-align:center}
+.schedule-phase:before,.schedule-phase:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#b44570,#d3a7af,#559583);border-radius:2px}
+.schedule-slot{background:none;border:0;border-radius:0;box-shadow:none;padding:0}
+.schedule-slot-head{border:0;margin:0 0 9px;padding:0;gap:10px;align-items:baseline}
+.schedule-slot-head time{font-size:25px;letter-spacing:-.035em;color:#65374d;font-weight:900}
+.schedule-slot-head span{padding:0;border-radius:0;background:none;color:#796a73;letter-spacing:0;font-size:12px}
+.schedule-courts{gap:12px}
+.court-result{--court:#a63560;position:relative;overflow:hidden;border:1px solid #e6d4d7;border-left:5px solid var(--court);border-radius:13px;padding:12px 13px;background:#fff;box-shadow:0 5px 12px #65374d0c}
+.court-result.court-b{--court:#387b69}
+.schedule-match-meta{display:flex;justify-content:space-between;align-items:center;gap:4px;margin-bottom:9px}
+.schedule-match-id{background:var(--court);color:#fff;border-radius:6px;font-size:11px;font-weight:800;padding:4px 7px;white-space:normal;overflow-wrap:anywhere}
+.schedule-match-state{font-size:10px;color:#81727b;font-weight:700;white-space:nowrap}
+.schedule-match-state.done{color:#536e62}
+.schedule-teams{gap:0}
+.schedule-team,.schedule-team.is-winner,.schedule-team.is-loser{background:transparent;border:0;border-radius:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:10px 0;min-height:46px;text-align:left;color:#362f39}
+.schedule-team+.schedule-team{border-top:1px solid #eee5e8}
+.schedule-team-info{display:flex;flex-direction:column;min-width:0;gap:2px}
+.schedule-team strong{font-size:clamp(13px,2vw,17px);line-height:1.35;font-weight:800;overflow-wrap:anywhere}
+.schedule-team .outcome{font-size:9px;letter-spacing:.04em;color:#8b7b82}
+.schedule-team.is-winner strong,.schedule-team.is-winner .outcome,.schedule-team.is-winner .inside-count{color:#c32945}
+.schedule-team.is-loser .inside-count{color:#9d9195}
+.schedule-team .inside-count{font-size:clamp(24px,3.2vw,32px);line-height:1;font-weight:900;font-variant-numeric:tabular-nums;justify-self:end;min-width:1.2em;text-align:right;color:#3e3440}
+.schedule-team .inside-count.pending{color:#b4a7ae}
+.bracket-visual .connector{stroke:#b9a9af;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.bracket-visual .connector.won{stroke:#d62839;stroke-width:4}
+.bracket-visual .match-card.winning-team{stroke:#d62839;fill:#fff5f6;stroke-width:1.7}
+.bracket-visual .outcome-label{font-size:8px;fill:#8e737e}
+.bracket-visual .outcome-label.winner{fill:#b42332}
 @media(max-width:760px){
-  #final .card,.panel[id^="place"] .card{overflow-x:auto!important;overflow-y:hidden!important;-webkit-overflow-scrolling:touch;}
-  .bracket-board{display:grid!important;width:max-content!important;min-width:850px!important;max-width:none!important;}
-  .bracket-board .bracket-lines{z-index:0!important;display:block!important;}
-  .bracket-board > .bracket-col,.bracket-board > .third-place-box{position:relative;z-index:1!important;}
-  .bracket-visual{display:none!important;}
+ #matches>.card{padding:10px}
+ #matches .schedule-list{gap:17px}
+ .schedule-courts,.schedule-court-heads{gap:8px}
+ .court-result{padding:8px 7px;border-left-width:4px;border-radius:10px}
+ .schedule-match-id{font-size:10px;padding:4px 5px}
+ .schedule-match-state{font-size:9px}
+ .schedule-team,.schedule-team.is-winner,.schedule-team.is-loser{gap:5px;padding:9px 0}
+ .schedule-team strong{font-size:13px}
+ .schedule-team .inside-count{font-size:24px}
+ .schedule-team .outcome{justify-self:start}
 }
-@media(min-width:761px){
-  .bracket-board .bracket-lines{z-index:0;}
-  .bracket-board > .bracket-col,.bracket-board > .third-place-box{position:relative;z-index:1;}
+
+
+/* Kutani Cup 2027 — v16: spring burgundy, deep indigo and kiln-gold */
+:root{--ink:#242039;--muted:#665b70;--rose:#c43d70;--rose-deep:#8c194d;--petal:#efc6d7;--cream:#fff9f3;--leaf:#216c61;--leaf-pale:#e2f0e9;--line:#dfc4d2;--plum:#35223e;--gold:#c7954b;--navy:#292544}
+body{background:radial-gradient(ellipse at 2% 0%,#f0ccdb 0%,transparent 43%),radial-gradient(ellipse at 98% 12%,#e0ece0 0%,transparent 40%),#f8f2f4;color:var(--ink)}
+header{background:linear-gradient(115deg,#3b153b 0%,#911a50 54%,#b83869 100%);border-bottom:4px solid #cc9c57;padding:32px 18px 29px}
+header:before,header:after{opacity:.13;color:#ffe1e9}
+header h1{letter-spacing:.045em;color:white;text-shadow:0 3px 12px #42102c80}
+.eyebrow{color:#ffe5ba;letter-spacing:.17em}
+.pill{background:#fff1;border-color:#ffffff55}
+nav{background:#34233c;border-bottom:0;box-shadow:0 5px 18px #33223a26;padding:5px max(6px,calc((100vw - 1120px)/2));gap:3px}
+nav button{color:#ece0ec;border:0;border-radius:7px;padding:13px 14px;font-weight:760}
+nav button:hover{background:#65405c;color:#fff}
+nav button.active{background:#b52d64;color:#fff;box-shadow:inset 0 -3px 0 #e6b16b;border:0}
+main{padding-top:20px}
+.section-title{color:#4b2145;font-size:24px;font-weight:850;letter-spacing:.015em}
+.section-title:before{width:7px;height:27px;border-radius:2px;background:linear-gradient(#aa2059 65%,#cf9c4d 65%)}
+.card{background:#fff;border:1px solid #e3cbd7;border-radius:15px;box-shadow:0 5px 18px #4d234b0c}
+.card h3{color:#4a2549;font-weight:850;letter-spacing:.02em}
+.hero-card{background:linear-gradient(125deg,#522044,#92295c);border:1px solid #7e3157;color:#fff;padding:23px 20px}
+.hero-card h2{color:#fff;font-size:27px}
+.hero-card .date{color:#f9d9a4}
+.hero-card div[style]{color:#f3e4ed!important}
+.hero-card .status{background:#e8ba70;color:#3d2540;font-weight:850}
+.notice{background:#f6e3ed;border-color:#e7b7ce;color:#5e2d51;border-left:4px solid #aa2c63;margin-bottom:12px}
+.sample-data-banner{color:#73324f;background:#f1dce8;border-color:#d7a0bb;font-size:11px;letter-spacing:.025em}
+table{border:1px solid #e3ced9;border-radius:10px;overflow:hidden}
+th{background:#63324f;color:#fff0f8;font-weight:850;border-color:#875271}
+td{border-color:#eadfe6;color:#30283d}
+tbody tr:nth-child(even)>td:not([class]){background:#faf5f8}
+.team-list tbody td:nth-child(2),#standings tbody td:nth-child(2){font-weight:750}
+#standings tbody td:first-child{color:#92234f;font-weight:900;font-size:15px}
+#standings tbody td:nth-child(6){font-weight:900;color:#81224e;background:#f8e8f0}
+.team-abbr{background:#f1d5e5;color:#7d234b}
+#league .league-matrix-wrap .matrix{width:1616px;min-width:1616px;table-layout:fixed}
+#league .matrix thead th{background:#63324f;color:#fff;white-space:normal;overflow-wrap:anywhere;height:66px}
+#league .matrix tbody th,#league .matrix .diagonal{background:#63324f;color:#fff}
+#league .matrix .sum,#league .matrix thead th.sum{background:#e5f0eb;color:#205a51}
+#league .matrix .not-scheduled{background:#fff3f6;color:#b93465}
+#league .matrix .scheduled{background:#fff9ed;color:#734d28}
+#league .matrix .matrix-win{background:#f6dbe8;color:#9d164d}
+#league .matrix .matrix-loss{background:#e9edf5;color:#444b6c}
+#league .matrix .matrix-draw{background:#f6edcf;color:#80551c}
+.matrix-mark,.matrix-score{display:block;line-height:1.25}
+.matrix-mark{font-size:14px;font-weight:900}
+.matrix-score{font-size:11px;font-weight:750;margin-top:2px;font-variant-numeric:tabular-nums}
+#matches>.card{background:#fff7fa;border-color:#e5c5d4}
+.schedule-court-heads span{background:#a72257;box-shadow:0 3px 0 #731638}
+.schedule-court-heads span:nth-child(2){background:#216c61;box-shadow:0 3px 0 #144e43}
+.court-result{--court:#a72257;border-color:#e7d0db;border-left-color:var(--court);box-shadow:0 5px 14px #4c24450c}
+.court-result.court-b{--court:#216c61}
+.schedule-phase{color:#54264b}
+.schedule-phase:before,.schedule-phase:after{background:linear-gradient(90deg,#b62d63,#c7954b,#216c61)}
+.schedule-slot-head time{color:#4e2349}
+.schedule-team strong{color:#27223c}
+.schedule-team.is-winner strong,.schedule-team.is-winner .outcome,.schedule-team.is-winner .inside-count{color:#c51d3e}
+.mobile-rank{background:#783256;color:#fff}
+.mobile-stat-card,.mobile-team-card{border-color:#dfc4d2}
+footer{background:#34223b;color:#f7e3ef}
+.bracket-visual{background:#fff;padding:12px 0 10px;border-radius:10px}
+.bracket-key{display:flex;align-items:center;gap:7px;color:#66556a;font-size:11px;font-weight:750;padding:0 10px 13px}
+.key-line{width:23px;border-top:4px solid #d1213e;border-radius:3px}
+.key-score{background:#2d294b;color:#fff;border-radius:4px;padding:1px 7px;margin-left:12px}
+.bracket-visual .connector{stroke:#b5a5b4;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.bracket-visual .connector.won{stroke:#d1213e;stroke-width:4.6}
+.bracket-visual .match-card{fill:#fff;stroke:#b99aac;stroke-width:1.5}
+.bracket-visual .match-card.winning-team{fill:#fff3f6;stroke:#cc345d;stroke-width:1.7}
+.bracket-visual .team-name{font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;font-size:12px;font-weight:750;fill:#26223a}
+.bracket-visual .team-name.winner{fill:#a91f47}
+.bracket-visual .seed-caption{font-size:9px;font-weight:650;fill:#746779}
+.bracket-visual .round-label{font-size:11.5px;font-weight:850;fill:#6e2855}
+.bracket-visual .match-title{font-size:10px;font-weight:750;fill:#6d5f73}
+.bracket-visual .score-bg{fill:#30294c}
+.bracket-visual .score-bg.pending{fill:#d8cbd6}
+.bracket-visual .score-bg.score-won{fill:#a82653}
+.bracket-visual .team-score{fill:#fff;font-size:12px;font-weight:900}
+.bracket-visual .score-bg.pending + .team-score{fill:#5e5062}
+.bracket-visual .junction-dot{fill:#b5a5b4}
+.bracket-visual .junction-dot.resolved{fill:#d1213e}
+.bracket-visual .champion-box{fill:#77224f;stroke:#c99a5e;stroke-width:2}
+.bracket-visual .champion-box.rank-pending{fill:#63546a;stroke:#c4b5c4}
+.bracket-visual .champion-label{fill:#fbe0a9;font-size:11px;font-weight:900}
+.bracket-visual .champion-text{font-size:12px;font-weight:850;fill:#fff}
+.bracket-visual .independent-title{font-size:13px;fill:#6e2855;font-weight:850}
+@media(max-width:760px){nav{padding:4px 5px}nav button{padding:11px 12px;font-size:12px}.hero-card{padding:19px 15px}.section-title{font-size:21px}.card{border-radius:13px}}
+
+
+/* v17 — compact presentation for the approved spring tournament design */
+.sample-data-banner{display:flex;gap:8px;justify-content:space-between;align-items:center;text-align:left;background:#f3dce8;color:#76254c;border:1px solid #dca5bf}
+.sample-data-banner button,.league-mobile-controls button,.bracket-overview-toggle{border:0;border-radius:7px;background:#67304f;color:#fff;padding:8px 10px;font-size:11px;font-weight:800;white-space:nowrap;cursor:pointer}
+.hero-sub{color:#f3dbb7;font-weight:750;margin-bottom:7px}
+.schedule-table{table-layout:fixed;min-width:0}
+.schedule-table th:first-child{width:31%}
+.schedule-table tbody td:first-child{font-weight:850;color:#792650;font-variant-numeric:tabular-nums;white-space:normal}
+.schedule-table tbody td:nth-child(2){text-align:left;line-height:1.5}
+.draft-note{font-size:12px;color:#735871;background:#f8edf3;border-left:3px solid #bf5681;padding:9px 12px;line-height:1.6}
+.info-list{display:grid;grid-template-columns:100px 1fr;margin:0;gap:0;font-size:14px}
+.info-list dt,.info-list dd{padding:11px 0;border-bottom:1px solid #eadce4;margin:0;line-height:1.7}
+.info-list dt{color:#7d2953;font-weight:800;padding-right:10px}
+.info-list a{color:#8c194d;font-weight:750}
+.rule-topic{border-top:1px solid #eadce4;margin-top:14px;padding-top:3px}
+.rule-topic h4{color:#7b2a53;margin:12px 0 5px}
+.rule-topic ul{margin:0;padding-left:1.35em;line-height:1.75;font-size:13px}
+.rule-topic li{margin:5px 0}
+.schedule-court-heads span{background:#9c2257;box-shadow:0 3px 0 #731638}
+.schedule-court-heads span:nth-child(2){background:#3d315e;box-shadow:0 3px 0 #2b2341}
+.court-result{--court:#9c2257}
+.court-result.court-b{--court:#3d315e}
+.schedule-phase:before,.schedule-phase:after{background:linear-gradient(90deg,#a72d60,#c7954b,#3d315e)}
+.schedule-break{padding:11px 12px;border:1px solid #e1c5d5;background:#f4e5ed;color:#68304f;text-align:center;border-radius:10px;font-weight:800;font-size:13px}
+#league .matrix thead th.sum{background:#4d345f;color:#fff}
+#league .matrix tbody td.sum{background:#f5e9f2;color:#5b2a55;border-color:#e6d3e1}
+#league .matrix tbody td.sum:last-child{background:#e9cee0;color:#79204f;font-weight:950}
+#league .matrix th:first-child,#league .matrix tbody th{position:sticky;left:0;z-index:2;background:#63324f;color:#fff}
+#league .league-matrix-wrap .matrix{table-layout:fixed;width:1454px;min-width:1454px}
+#league .matrix col.matrix-team-name-col{width:150px}
+#league .matrix col.matrix-opponent-col{width:65px}
+#league .matrix col.matrix-total-col{width:66px}
+#league .matrix thead th{height:65px;white-space:normal;overflow-wrap:anywhere}
+.league-mobile-controls{display:none}
+.bracket-visual{overflow:hidden!important}
+.bracket-scroll{overflow-x:auto;overflow-y:hidden;max-width:100%;-webkit-overflow-scrolling:touch;scrollbar-color:#bd85a4 #f5eaf0}
+.bracket-overview-toggle{margin-left:auto;background:#63324f}
+.bracket-visual.overview .bracket-scroll svg{min-width:0!important;width:100%;height:auto}
+.bracket-key{flex-wrap:wrap}
+.rank-intro{font-size:13px;color:#715f72;margin:0 0 14px}
+.final-rank-table{table-layout:fixed;width:100%;min-width:0}
+.final-rank-table th:first-child{width:20%}
+.final-rank-table th:last-child{width:22%}
+.final-rank-table td:nth-child(2){font-weight:800;text-align:left;overflow-wrap:anywhere;color:#34243d}
+.final-rank-table td:first-child{padding:9px 5px}
+.rank-medal{display:inline-block;min-width:48px;padding:6px 7px;font-size:14px;border-radius:7px;font-weight:900;color:#68304f;background:#f3e3eb}
+.rank-1 td{background:#fff0c9!important}.rank-1 .rank-medal{background:#b17b28;color:#fff}
+.rank-2 td{background:#f1edf6!important}.rank-2 .rank-medal{background:#6d6686;color:#fff}
+.rank-3 td{background:#f9e6dd!important}.rank-3 .rank-medal{background:#a75c43;color:#fff}
+.rank-state{font-size:11px;color:#77596d}
+@media(max-width:760px){
+ nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:5px 6px;overflow:visible}
+ nav button{font-size:11px;line-height:1.2;padding:9px 2px;white-space:normal;min-height:35px}
+ header{padding:22px 12px 20px}
+ .sample-data-banner{font-size:10px;padding:8px;gap:6px}
+ .sample-data-banner button{font-size:10px;padding:7px}
+ .hero-card .status{font-size:11px}
+ .info-list{grid-template-columns:70px 1fr;font-size:12px}
+ .rule-topic ul{font-size:12px}
+ .schedule-table tbody td{font-size:12px;padding:8px 5px}
+ #guidelines .team-list{width:100%;min-width:0;table-layout:fixed}
+ #guidelines .team-list th:nth-child(1){width:12%}
+ #guidelines .team-list th:nth-child(2){width:41%}
+ #guidelines .team-list th:nth-child(3){width:27%}
+ #guidelines .team-list th:nth-child(4){width:20%}
+ #guidelines .team-list th,#guidelines .team-list td{font-size:10px;padding:7px 4px;overflow-wrap:anywhere}
+ #guidelines .team-abbr{white-space:normal;padding:2px 3px}
+ .league-mobile-controls{display:flex;gap:7px;align-items:center;margin:0 0 10px}
+ .league-mobile-controls select{flex:1;min-width:0;font-size:13px;padding:8px;border:1px solid #d8b8cd;background:#fff;border-radius:7px;color:#4e2949}
+ #league.team-view .league-matrix-wrap{display:none!important}
+ #league.team-view #leagueMobileResults{display:block!important}
+ #league.team-view #leagueMobileResults .mobile-team-card[hidden]{display:none}
+ #league .league-matrix-wrap .matrix{min-width:1454px;width:1454px}
+ #league .matrix td,#league .matrix th{font-size:11px}
+ .bracket-key{font-size:10px;padding:0 3px 8px}
+ .bracket-overview-toggle{font-size:10px;padding:6px 8px}
+ .final-rank-table th:first-child{width:21%}.final-rank-table th:last-child{width:24%}
+ .final-rank-table td{padding:10px 6px;font-size:13px}
+ .rank-medal{min-width:42px;font-size:12px}
 }
+
+
+/* v18 — compact mobile and whole-table modes */
+header{min-height:0;padding:16px 18px 15px}
+header h1{font-size:clamp(26px,5vw,42px);margin:0 0 4px;line-height:1.14}
+header .sub{font-size:12px;line-height:1.3}
+header .meta{margin-top:8px;gap:5px}
+header .pill{font-size:11px;padding:3px 7px}
+.hero-card{display:block;padding:12px 15px}
+.hero-card:after{display:none;content:none}
+.hero-card .date{font-size:12px}
+.hero-card h2{margin:3px 0;font-size:23px;line-height:1.25}
+.hero-card .hero-sakura{display:inline-block;font-size:.82em;vertical-align:.03em;margin-left:3px}
+.hero-sub{font-size:12px;margin-bottom:2px}
+.hero-card div[style]{font-size:12px}
+#guidelines .card h3,#standings .card h3{margin:0 0 8px}
+#guidelines .card,#standings .card{margin-bottom:10px}
+#guidelines .schedule-table th,#guidelines .schedule-table td{padding:5px 7px;line-height:1.3}
+#guidelines .rule-topic{margin-top:8px}
+#guidelines .rule-topic h4{margin:7px 0 3px}
+#guidelines .rule-topic ul{line-height:1.5}
+#guidelines .rule-topic li{margin:3px 0}
+#guidelines .draft-note{margin:8px 0 0;padding:6px 8px}
+.section-toolbar{display:flex;justify-content:space-between;align-items:center;gap:5px;margin:0 0 8px}
+.section-toolbar .section-title{margin:0;min-width:0}
+.view-toggle{flex:0 0 auto;font-size:12px;font-weight:800;color:#fff;border:1px solid #733552;background:#67304f;border-radius:7px;padding:7px 10px;cursor:pointer;white-space:nowrap}
+.view-toggle.selected{background:#f4e5ed;color:#67304f}
+#matches .schedule-card{padding:12px}
+#matches .schedule-list{gap:8px}
+.schedule-court-heads{gap:7px}
+.schedule-court-heads span{padding:6px 8px;font-size:13px;box-shadow:none;border-radius:7px}
+.schedule-phase{font-size:13px;margin:4px 0 0;gap:6px}
+.schedule-slot-head{margin:0 0 4px;gap:5px}
+.schedule-slot-head time{font-size:17px}
+.schedule-slot-head span{font-size:10px}
+.schedule-courts{gap:7px}
+.court-result{padding:5px 7px;border-left-width:3px;border-radius:8px;box-shadow:none}
+.schedule-match-meta{margin-bottom:2px;gap:3px}
+.schedule-match-id{font-size:10px;padding:2px 4px;line-height:1.15}
+.schedule-match-state{font-size:9px}
+.schedule-team,.schedule-team.is-winner,.schedule-team.is-loser{min-height:0;padding:4px 0;gap:5px}
+.schedule-team-info{gap:0}
+.schedule-team strong{font-size:13px;line-height:1.2}
+.schedule-team .outcome{font-size:8px;line-height:1.1}
+.schedule-team .inside-count{font-size:19px;min-width:1em}
+.schedule-break{font-size:11px;padding:5px 7px;border-radius:6px}
+#matches .schedule-list.overview{gap:4px}
+#scheduleList.overview .schedule-court-heads{padding-left:49px}
+#scheduleList.overview .schedule-slot{display:grid;grid-template-columns:44px minmax(0,1fr);gap:5px;align-items:center}
+#scheduleList.overview .schedule-slot-head{display:block;margin:0;line-height:1.1}
+#scheduleList.overview .schedule-slot-head time{font-size:13px;display:block;white-space:nowrap}
+#scheduleList.overview .schedule-slot-head span{display:block;font-size:8px;margin-top:3px;white-space:nowrap}
+#scheduleList.overview .schedule-courts{gap:4px}
+#scheduleList.overview .court-result{padding:3px 4px;border-left-width:2px;border-radius:5px}
+#scheduleList.overview .schedule-match-meta{margin-bottom:1px}
+#scheduleList.overview .schedule-match-id{font-size:8px;padding:2px 3px}
+#scheduleList.overview .schedule-match-state,#scheduleList.overview .outcome{display:none}
+#scheduleList.overview .schedule-team{padding:3px 0;gap:2px}
+#scheduleList.overview .schedule-team strong{font-size:10px;line-height:1.15}
+#scheduleList.overview .inside-count{font-size:14px;line-height:1}
+#scheduleList.overview .schedule-break{padding:3px 4px;font-size:10px}
+.league-legend{font-size:11px;color:#684a61;margin:0 0 7px;line-height:1.4}
+.league-overview-note,.matrix-row-num,.matrix-column-num{display:none}
+#league.overview .league-overview-note{display:block;margin:0 0 5px;font-size:10px;color:#71556b}
+#league.overview .league-card{padding:7px}
+#league.overview .league-matrix-wrap{overflow-x:hidden!important}
+#league.overview .league-matrix-wrap .matrix{width:100%!important;min-width:0!important;table-layout:fixed}
+#league.overview .matrix col.matrix-team-name-col{width:24%!important}
+#league.overview .matrix col.matrix-opponent-col,#league.overview .matrix col.matrix-total-col{width:3.8%!important}
+#league.overview .matrix th,#league.overview .matrix td{position:static;min-width:0!important;padding:3px 0;font-size:clamp(7px,1.8vw,11px);line-height:1.05;overflow-wrap:normal}
+#league.overview .matrix thead th{height:26px;white-space:nowrap}
+#league.overview .matrix tbody th{position:static;padding:3px 2px;text-align:left;overflow-wrap:anywhere;font-size:clamp(8px,2.2vw,12px);line-height:1.1}
+#league.overview .matrix .matrix-row-num{display:inline-block;margin-right:2px;font-size:.8em;color:#f9d7ab}
+#league.overview .matrix .matrix-full-name{display:none}
+#league.overview .matrix .matrix-column-num{display:inline}
+#league.overview .matrix .matrix-mark{font-size:clamp(8px,2.3vw,12px);line-height:1}
+#league.overview .matrix .matrix-score{font-size:clamp(6px,1.6vw,10px);white-space:nowrap;letter-spacing:-.04em;margin-top:2px}
+#league.overview .matrix .not-scheduled{font-size:clamp(7px,2vw,12px);white-space:nowrap}
+#league.overview .matrix tbody td{height:28px}
+.compact-rules{padding-left:1.5em;margin:0;font-size:14px;line-height:1.45}
+.compact-rules li{margin:4px 0;word-break:keep-all;overflow-wrap:normal}
+.compact-rules small{display:block;font-size:.84em;white-space:nowrap;color:#72556b}
+.bracket-visual.overview .bracket-scroll{overflow-x:hidden}
+@media(max-width:760px){
+ header{padding:10px 12px 11px;min-height:0}
+ header h1{font-size:26px}
+ header .sub{font-size:10px}
+ header .meta{margin-top:6px}
+ header .pill{font-size:10px;padding:2px 6px}
+ nav{gap:2px;padding:3px 4px}
+ nav button{padding:6px 2px;min-height:29px}
+ main.wrap{padding:6px 8px 14px}
+ .sample-data-banner{margin:5px 0 8px;padding:5px 7px}
+ .sample-data-banner button{padding:5px 6px}
+ .section-title{font-size:19px;margin:8px 0}
+ .card{padding:10px;margin-bottom:10px}
+ .hero-card{display:block;padding:10px 12px}
+ .hero-card h2{font-size:21px}
+ #guidelines .team-list th,#guidelines .team-list td{padding:5px 3px}
+ #matches .schedule-card{padding:6px}
+ #matches .schedule-list{gap:7px}
+ .schedule-slot-head time{font-size:16px}
+ .court-result{padding:4px 6px}
+ .schedule-team strong{font-size:12px}
+ .schedule-team .inside-count{font-size:17px}
+ #scheduleList.overview .schedule-team strong{font-size:10px}
+ #scheduleList.overview .inside-count{font-size:14px}
+ .view-toggle{font-size:11px;padding:6px 8px}
+ .compact-rules{font-size:12px}
+ .compact-rules small{font-size:10px}
+}
+
+
+/* v19 — preserve pending ranks and use the entire frame by default */
+.rank-status-note{margin:0 0 6px}
+.mobile-stat-card.pending-rank{align-items:center;gap:10px;padding:6px 10px;margin:4px 0}
+.pending-rank .mobile-rank{flex-basis:34px;height:32px;font-size:15px;border-radius:7px}
+.pending-rank .mobile-stat-main>strong{font-size:15px;color:#71586c}
+@media(max-width:760px){.pending-rank .rank-state{font-size:10px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<div class="eyebrow">KUTANI CUP · SPRING DODGEBALL</div>
+
 <h1>第２回 九谷杯</h1>
 <div class="sub">春の九谷杯｜大会要項・対戦表・順位決定戦</div>
 <div class="meta"><span class="pill">📅 令和9年4月4日（日）</span><span class="pill">📍 小松末広体育館</span></div>
 </div></header>
-<nav aria-label="大会メニュー"><button class="active" data-tab="guidelines">大会要項</button><button data-tab="matches">対戦表</button><button data-tab="league">予選リーグ</button><button data-tab="standings">予選順位</button><button data-tab="final">決勝トーナメント</button><button data-tab="place58">5位～8位決定戦</button><button data-tab="place912">9位～12位決定戦</button><button data-tab="place1316">13位～16位決定戦</button></nav>
+<nav aria-label="大会メニュー"><button class="active" data-tab="guidelines">大会要項</button><button data-tab="matches">対戦表</button><button data-tab="league">予選リーグ</button><button data-tab="standings">予選順位</button><button data-tab="final">決勝トーナメント</button><button data-tab="place58">5位～8位決定戦</button><button data-tab="place912">9位～12位決定戦</button><button data-tab="place1316">13位～16位決定戦</button><button data-tab="ranking">最終順位</button></nav>
+<main class="wrap"><div class="sample-data-banner"><span>対戦カード・試合時刻は仮設定です。確定後に更新します。</span></div>
+<section class="panel active" id="guidelines"><h2 class="section-title">大会要項</h2>
+<div class="card hero-card"><div><div class="date">2027.04.04 SUN</div><h2>第２回 九谷杯 <span class="hero-sakura" aria-hidden="true">🌸</span></h2><div class="hero-sub">Kutani ２周年記念大会</div><div style="color:var(--muted)">小松末広体育館（義経アリーナ）</div></div></div>
+<div class="card"><h3>当日スケジュール</h3><div class="table-wrap"><table class="schedule-table"><thead><tr><th>時刻</th><th>内容</th></tr></thead><tbody><tr><td>07:40</td><td>開場</td></tr><tr><td>08:00～08:15</td><td>受付・会場練習 グループA</td></tr><tr><td>08:10</td><td>審判団会議（第2会議室）</td></tr><tr><td>08:15～08:30</td><td>会場練習 グループB</td></tr><tr><td>08:20</td><td>代表者会議（アリーナ本部前）</td></tr><tr><td>08:40</td><td>開会式</td></tr><tr><td>08:50～</td><td>予選リーグ（仮）</td></tr><tr><td>午前中</td><td>時間調整休憩（時刻要確認）</td></tr><tr><td>11:31～12:20</td><td>昼休憩</td></tr><tr><td>12:20</td><td>予選リーグ再開</td></tr><tr><td>13:14～13:35</td><td>予選集計・順位確定</td></tr><tr><td>13:35～16:15</td><td>決勝トーナメント・順位決定戦</td></tr><tr><td>16:20</td><td>閉会式</td></tr><tr><td>16:35</td><td>遠方チーム解散・北陸チーム片付け</td></tr><tr><td>16:50</td><td>完全撤収</td></tr></tbody></table></div><p class="draft-note">時間はスケジュール素案を反映。予選開始は要項9:00・表8:50のため8:50を仮採用。午前の時間調整休憩は開始時刻を要確認。</p></div>
 
-<section class="panel active" id="guidelines"><h2 class="section-title">大会要項</h2><div class="card hero-card"><div><div class="date">2027.04.04 SUN</div><h2>第２回 九谷杯</h2><div style="color:var(--muted)">小松末広体育館（石川県小松市末広町72番地）</div></div><span class="status">SPRING CUP</span></div><div class="card"><h3>当日スケジュール</h3><div class="table-wrap"><table class="schedule-table"><thead><tr><th>時刻</th><th>内容</th></tr></thead><tbody><tr><td>7:40～8:00</td><td>開場・受付</td></tr><tr><td>8:00～8:15</td><td>アリーナ練習 グループ A</td></tr><tr><td>8:15～8:30</td><td>アリーナ練習 グループ B</td></tr><tr><td>8:10～8:20</td><td>審判会議</td></tr><tr><td>8:20～8:30</td><td>監督会議</td></tr><tr><td>8:40～8:50</td><td>開会式</td></tr><tr><td>9:00～</td><td>予選リーグ開始</td></tr><tr><td>12:00～12:40</td><td>昼休憩</td></tr><tr><td>13:30～13:40</td><td>予選集計・順位確定</td></tr><tr><td>13:40～</td><td>決勝トーナメント開始</td></tr><tr><td>16:20</td><td>閉会式</td></tr><tr><td>17:00</td><td>完全撤収</td></tr></tbody></table></div></div><div class="card"><h3>特記事項</h3>
-<p>駐車場は周辺の施設駐車場をご利用ください。</p>
-<p>お弁当をご注文されているチームは、受付時もしくは受取の際に集金いたします。</p>
-</div>
-<div class="card"><h3>参加チーム</h3><div class="table-wrap"><table class="team-list"><thead><tr><th>番号</th><th>チーム名</th><th>略称</th><th>都道府県</th></tr></thead><tbody><tr><td>1</td><td>Kutani</td><td><span class="team-abbr">Kutani</span></td><td>石川県</td></tr><tr><td>2</td><td>白虎隊</td><td><span class="team-abbr">白虎隊</span></td><td>石川県</td></tr><tr><td>3</td><td>THUNDERyouth</td><td><span class="team-abbr">THUNDER</span></td><td>富山県</td></tr><tr><td>4</td><td>椿</td><td><span class="team-abbr">椿</span></td><td>新潟県</td></tr><tr><td>5</td><td>RE:BOOT!</td><td><span class="team-abbr">RE:BOOT!</span></td><td>新潟県</td></tr><tr><td>6</td><td>BigBlue2nd</td><td><span class="team-abbr">BigBlue</span></td><td>新潟県</td></tr><tr><td>7</td><td>Dandelion</td><td><span class="team-abbr">Dandelion</span></td><td>新潟県</td></tr><tr><td>8</td><td>NEXUS BEAT</td><td><span class="team-abbr">NEXUSBEAT</span></td><td>長野県</td></tr><tr><td>9</td><td>Re:RISE</td><td><span class="team-abbr">Re:RISE</span></td><td>長野県</td></tr><tr><td>10</td><td>ガンバNEXUS</td><td><span class="team-abbr">ガンバ</span></td><td>岐阜県</td></tr><tr><td>11</td><td>Red Comet</td><td><span class="team-abbr">Red Comet</span></td><td>愛知県</td></tr><tr><td>12</td><td>甲賀流忍者火影</td><td><span class="team-abbr">火影</span></td><td>滋賀県</td></tr><tr><td>13</td><td>Tsuruga.N.JR</td><td><span class="team-abbr">Tsuruga</span></td><td>福井県</td></tr><tr><td>14</td><td>E.Z-Vision</td><td><span class="team-abbr">E.Z-Vision</span></td><td>福井県</td></tr><tr><td>15</td><td>Rush</td><td><span class="team-abbr">Rush</span></td><td>滋賀県</td></tr><tr><td>16</td><td>ドラゴンボール</td><td><span class="team-abbr">ドラゴン</span></td><td>愛知県</td></tr></tbody></table></div></div></section>
-<section class="panel" id="matches"><h2 class="section-title">対戦表</h2><div class="notice">※以下は大会サイト確認用の仮データです。対戦相手・得点・順位はすべて想定で、実際の大会結果ではありません。各時間帯のAコート・Bコートの試合を、時間軸に沿って横並びで表示しています。試合結果が入力されると勝敗と内野人数が反映されます。</div><div class="card"><div id="scheduleList" class="schedule-list"></div><div class="table-wrap timeline-seed"><table class="timeline"><thead><tr><th class="">時間</th><th>試合数</th><th class="court-head-a">Aコート</th><th class="court-head-b">Bコート</th></tr></thead><tbody><tr><td class="time">09:00</td><td class="game-count">予選1<br>予選2</td><td class="court-cell-a"><span class="game">Kutani vs ドラゴンボール</span></td><td class="court-cell-b"><span class="game">白虎隊 vs Rush</span></td></tr><tr><td class="time">09:10</td><td class="game-count">予選3<br>予選4</td><td class="court-cell-a"><span class="game">THUNDERyouth vs E.Z-Vision</span></td><td class="court-cell-b"><span class="game">椿 vs Tsuruga.N.JR</span></td></tr><tr><td class="time">09:20</td><td class="game-count">予選5<br>予選6</td><td class="court-cell-a"><span class="game">RE:BOOT! vs 甲賀流忍者火影</span></td><td class="court-cell-b"><span class="game">BigBlue2nd vs Red Comet</span></td></tr><tr><td class="time">09:30</td><td class="game-count">予選7<br>予選8</td><td class="court-cell-a"><span class="game">Dandelion vs ガンバNEXUS</span></td><td class="court-cell-b"><span class="game">NEXUS BEAT vs Re:RISE</span></td></tr><tr><td class="time">09:40</td><td class="game-count">予選9<br>予選10</td><td class="court-cell-a"><span class="game">Kutani vs Rush</span></td><td class="court-cell-b"><span class="game">ドラゴンボール vs E.Z-Vision</span></td></tr><tr><td class="time">09:50</td><td class="game-count">予選11<br>予選12</td><td class="court-cell-a"><span class="game">白虎隊 vs Tsuruga.N.JR</span></td><td class="court-cell-b"><span class="game">THUNDERyouth vs 甲賀流忍者火影</span></td></tr><tr><td class="time">10:00</td><td class="game-count">予選13<br>予選14</td><td class="court-cell-a"><span class="game">椿 vs Red Comet</span></td><td class="court-cell-b"><span class="game">RE:BOOT! vs ガンバNEXUS</span></td></tr><tr><td class="time">10:10</td><td class="game-count">予選15<br>予選16</td><td class="court-cell-a"><span class="game">BigBlue2nd vs Re:RISE</span></td><td class="court-cell-b"><span class="game">Dandelion vs NEXUS BEAT</span></td></tr><tr><td class="time">10:20</td><td class="game-count">予選17<br>予選18</td><td class="court-cell-a"><span class="game">Kutani vs E.Z-Vision</span></td><td class="court-cell-b"><span class="game">Rush vs Tsuruga.N.JR</span></td></tr><tr><td class="time">10:30</td><td class="game-count">予選19<br>予選20</td><td class="court-cell-a"><span class="game">ドラゴンボール vs 甲賀流忍者火影</span></td><td class="court-cell-b"><span class="game">白虎隊 vs Red Comet</span></td></tr><tr><td class="time">10:40</td><td class="game-count">予選21<br>予選22</td><td class="court-cell-a"><span class="game">THUNDERyouth vs ガンバNEXUS</span></td><td class="court-cell-b"><span class="game">椿 vs Re:RISE</span></td></tr><tr><td class="time">10:50</td><td class="game-count">予選23<br>予選24</td><td class="court-cell-a"><span class="game">RE:BOOT! vs NEXUS BEAT</span></td><td class="court-cell-b"><span class="game">BigBlue2nd vs Dandelion</span></td></tr><tr><td class="time">11:00</td><td class="game-count">予選25<br>予選26</td><td class="court-cell-a"><span class="game">Kutani vs Tsuruga.N.JR</span></td><td class="court-cell-b"><span class="game">E.Z-Vision vs 甲賀流忍者火影</span></td></tr><tr><td class="time">11:10</td><td class="game-count">予選27<br>予選28</td><td class="court-cell-a"><span class="game">Rush vs Red Comet</span></td><td class="court-cell-b"><span class="game">ドラゴンボール vs ガンバNEXUS</span></td></tr><tr><td class="time">11:20</td><td class="game-count">予選29<br>予選30</td><td class="court-cell-a"><span class="game">白虎隊 vs Re:RISE</span></td><td class="court-cell-b"><span class="game">THUNDERyouth vs NEXUS BEAT</span></td></tr><tr><td class="time">11:30</td><td class="game-count">予選31<br>予選32</td><td class="court-cell-a"><span class="game">椿 vs Dandelion</span></td><td class="court-cell-b"><span class="game">RE:BOOT! vs BigBlue2nd</span></td></tr><tr><td class="time">11:40</td><td class="game-count">予選33<br>予選34</td><td class="court-cell-a"><span class="game">Kutani vs 甲賀流忍者火影</span></td><td class="court-cell-b"><span class="game">Tsuruga.N.JR vs Red Comet</span></td></tr><tr><td class="time">11:50</td><td class="game-count">予選35<br>予選36</td><td class="court-cell-a"><span class="game">E.Z-Vision vs ガンバNEXUS</span></td><td class="court-cell-b"><span class="game">Rush vs Re:RISE</span></td></tr><tr><td class="time">12:40</td><td class="game-count">予選37<br>予選38</td><td class="court-cell-a"><span class="game">ドラゴンボール vs NEXUS BEAT</span></td><td class="court-cell-b"><span class="game">白虎隊 vs Dandelion</span></td></tr><tr><td class="time">12:50</td><td class="game-count">予選39<br>予選40</td><td class="court-cell-a"><span class="game">THUNDERyouth vs BigBlue2nd</span></td><td class="court-cell-b"><span class="game">椿 vs RE:BOOT!</span></td></tr><tr><td class="time">13:00</td><td class="game-count">予選41<br>予選42</td><td class="court-cell-a"><span class="game">Kutani vs Red Comet</span></td><td class="court-cell-b"><span class="game">甲賀流忍者火影 vs ガンバNEXUS</span></td></tr><tr><td class="time">13:10</td><td class="game-count">予選43<br>予選44</td><td class="court-cell-a"><span class="game">Tsuruga.N.JR vs Re:RISE</span></td><td class="court-cell-b"><span class="game">E.Z-Vision vs NEXUS BEAT</span></td></tr><tr><td class="time">13:20</td><td class="game-count">予選45<br>予選46</td><td class="court-cell-a"><span class="game">Rush vs Dandelion</span></td><td class="court-cell-b"><span class="game">ドラゴンボール vs BigBlue2nd</span></td></tr><tr><td class="time">13:30</td><td class="game-count">予選47<br>予選48</td><td class="court-cell-a"><span class="game">白虎隊 vs RE:BOOT!</span></td><td class="court-cell-b"><span class="game">THUNDERyouth vs 椿</span></td></tr><tr><td class="time">13:40</td><td class="game-count">決勝T1<br>決勝T2</td><td class="court-cell-a"><span class="game">予選1位 vs 予選16位</span></td><td class="court-cell-b"><span class="game">予選8位 vs 予選9位</span></td></tr><tr><td class="time">13:50</td><td class="game-count">決勝T3<br>決勝T4</td><td class="court-cell-a"><span class="game">予選5位 vs 予選12位</span></td><td class="court-cell-b"><span class="game">予選4位 vs 予選13位</span></td></tr><tr><td class="time">14:00</td><td class="game-count">決勝T5<br>決勝T6</td><td class="court-cell-a"><span class="game">予選3位 vs 予選14位</span></td><td class="court-cell-b"><span class="game">予選6位 vs 予選11位</span></td></tr><tr><td class="time">14:10</td><td class="game-count">決勝T7<br>決勝T8</td><td class="court-cell-a"><span class="game">予選7位 vs 予選10位</span></td><td class="court-cell-b"><span class="game">予選2位 vs 予選15位</span></td></tr><tr><td class="time">14:20</td><td class="game-count">決勝T9<br>決勝T10</td><td class="court-cell-a"><span class="game">49勝者 vs 50勝者</span></td><td class="court-cell-b"><span class="game">51勝者 vs 52勝者</span></td></tr><tr><td class="time">14:30</td><td class="game-count">決勝T11<br>決勝T12</td><td class="court-cell-a"><span class="game">53勝者 vs 54勝者</span></td><td class="court-cell-b"><span class="game">55勝者 vs 56勝者</span></td></tr><tr><td class="time">14:40</td><td class="game-count">決勝T13<br>決勝T14</td><td class="court-cell-a"><span class="game">57勝者 vs 58勝者</span></td><td class="court-cell-b"><span class="game">59勝者 vs 60勝者</span></td></tr><tr><td class="time">14:50</td><td class="game-count">決勝T15<br>決勝T16</td><td class="court-cell-a"><span class="game">61勝者 vs 62勝者</span></td><td class="court-cell-b"><span class="game">57敗者 vs 58敗者</span></td></tr><tr><td class="time">15:00</td><td class="game-count">決勝T17<br>決勝T18</td><td class="court-cell-a"><span class="game">59敗者 vs 60敗者</span></td><td class="court-cell-b"><span class="game">64勝者 vs 65勝者</span></td></tr><tr><td class="time">15:10</td><td class="game-count">決勝T19<br>決勝T20</td><td class="court-cell-a"><span class="game">64敗者 vs 65敗者</span></td><td class="court-cell-b"><span class="game">49敗者 vs 50敗者</span></td></tr><tr><td class="time">15:20</td><td class="game-count">決勝T21<br>決勝T22</td><td class="court-cell-a"><span class="game">51敗者 vs 52敗者</span></td><td class="court-cell-b"><span class="game">53敗者 vs 54敗者</span></td></tr><tr><td class="time">15:30</td><td class="game-count">決勝T23<br>決勝T24</td><td class="court-cell-a"><span class="game">55敗者 vs 56敗者</span></td><td class="court-cell-b"><span class="game">68勝者 vs 69勝者</span></td></tr><tr><td class="time">15:40</td><td class="game-count">決勝T25<br>決勝T26</td><td class="court-cell-a"><span class="game">70勝者 vs 71勝者</span></td><td class="court-cell-b"><span class="game">72勝者 vs 73勝者</span></td></tr><tr><td class="time">15:50</td><td class="game-count">決勝T27<br>決勝T28</td><td class="court-cell-a"><span class="game">72敗者 vs 73敗者</span></td><td class="court-cell-b"><span class="game">68敗者 vs 69敗者</span></td></tr><tr><td class="time">16:00</td><td class="game-count">決勝T29<br>決勝T30</td><td class="court-cell-a"><span class="game">70敗者 vs 71敗者</span></td><td class="court-cell-b"><span class="game">76勝者 vs 77勝者</span></td></tr><tr><td class="time">16:10</td><td class="game-count">決勝T31<br>3位決定戦</td><td class="court-cell-a"><span class="game">76敗者 vs 77敗者</span></td><td class="court-cell-b"><span class="game">61敗者 vs 62敗者</span></td></tr></tbody></table></div></div></section>
-<section class="panel" id="league"><h2 class="section-title">予選リーグ｜星取表</h2>
-<div class="card"><p>16チーム全チームを縦横に並べた星取表です。対戦予定のあるマスには「予定」、結果入力後は勝敗を表示します。横にスクロールして全チームの対戦状況を確認できます。</p><div id="leagueMobileResults" class="mobile-result-list" style="display:none"></div><div class="table-wrap league-matrix-wrap"><table class="matrix"><thead><tr><th>チーム</th><th>Kutani</th><th>白虎隊</th><th>THUNDERyouth</th><th>椿</th><th>RE:BOOT!</th><th>BigBlue2nd</th><th>Dandelion</th><th>NEXUS BEAT</th><th>Re:RISE</th><th>ガンバNEXUS</th><th>Red Comet</th><th>甲賀流忍者火影</th><th>Tsuruga.N.JR</th><th>E.Z-Vision</th><th>Rush</th><th>ドラゴンボール</th><th class="sum">勝ち</th><th class="sum">負け</th><th class="sum">引き分け</th><th class="sum">勝ち点</th></tr></thead><tbody><tr><th>Kutani</th><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>予定</td><td>予定</td><td>予定</td><td>予定</td><td>予定</td><td>予定</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>白虎隊</th><td></td><td>—</td><td></td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>THUNDERyouth</th><td></td><td></td><td>—</td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>椿</th><td></td><td></td><td>予定</td><td>—</td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td></td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>RE:BOOT!</th><td></td><td>予定</td><td></td><td>予定</td><td>—</td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td></td><td></td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>BigBlue2nd</th><td></td><td></td><td>予定</td><td></td><td>予定</td><td>—</td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td></td><td></td><td></td><td>予定</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>Dandelion</th><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td>—</td><td>予定</td><td></td><td>予定</td><td></td><td></td><td></td><td></td><td>予定</td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>NEXUS BEAT</th><td></td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td>—</td><td>予定</td><td></td><td></td><td></td><td></td><td>予定</td><td></td><td>予定</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>Re:RISE</th><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td>—</td><td></td><td></td><td></td><td>予定</td><td></td><td>予定</td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>ガンバNEXUS</th><td></td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td></td><td>—</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>Red Comet</th><td>予定</td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td></td><td></td><td></td><td>—</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>甲賀流忍者火影</th><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td></td><td></td><td></td><td>予定</td><td></td><td>—</td><td></td><td>予定</td><td></td><td>予定</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>Tsuruga.N.JR</th><td>予定</td><td>予定</td><td></td><td>予定</td><td></td><td></td><td></td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>—</td><td></td><td>予定</td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>E.Z-Vision</th><td>予定</td><td></td><td>予定</td><td></td><td></td><td></td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>—</td><td></td><td>予定</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>Rush</th><td>予定</td><td>予定</td><td></td><td></td><td></td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>—</td><td></td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr><tr><th>ドラゴンボール</th><td>予定</td><td></td><td></td><td></td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>予定</td><td></td><td>—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td><td class="sum">—</td></tr></tbody></table></div><p class="muted"><strong>勝ち点：</strong>勝ち２点、引き分け１点、負け０点</p></div></section>
-<section class="panel" id="standings"><h2 class="section-title">予選順位</h2><div class="card"><h3>順位の決定方法</h3><ol class="rule-list"><li>勝ち点（勝ち：2点、引き分け：1点、負け：0点）</li><li>自チームの内野人数が多いチーム</li><li>相手チームの内野人数が少ないチーム</li><li>上記で決まらない場合、キャプテンのじゃんけん1発勝負！</li></ol></div><div class="card"><h3>予選順位表</h3><div id="standingsMobileResults" class="mobile-result-list"></div><div class="table-wrap desktop-wide"><table><thead><tr><th>順位</th><th>チーム名</th><th>勝ち</th><th>負け</th><th>引き分け</th><th>勝ち点</th><th>自チーム内野人数</th><th>相手チーム内野人数</th></tr></thead><tbody><tr><td>1</td><td>Kutani</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2</td><td>白虎隊</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>3</td><td>THUNDERyouth</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4</td><td>椿</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>5</td><td>RE:BOOT!</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>6</td><td>BigBlue2nd</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>7</td><td>Dandelion</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>8</td><td>NEXUS BEAT</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>9</td><td>Re:RISE</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>10</td><td>ガンバNEXUS</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>11</td><td>Red Comet</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>12</td><td>甲賀流忍者火影</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>13</td><td>Tsuruga.N.JR</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>14</td><td>E.Z-Vision</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>15</td><td>Rush</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>16</td><td>ドラゴンボール</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div></div></section>
+<div class="card rule-card"><h3>注意事項</h3>
+<div class="rule-topic"><h4>審判について</h4><ul><li>各チーム1名の帯同審判をお願いします。資格の有無は問いませんが、主審・副審として試合進行が可能な方をお願いします。</li><li>帯同審判とは別に、各チーム1名、自チームの次の試合の線審にご協力ください。</li><li>審判確保が難しい場合はご連絡ください。審判協力をいただけるチームを優先する可能性があります。</li><li>審判服の着用は不要です。</li></ul></div>
+<div class="rule-topic"><h4>駐車場について</h4><ul><li>周辺の市営施設駐車場をご利用ください。別紙「駐車場案内図」を確認し、他施設利用者と譲り合ってご利用ください。</li><li>体育館前の乗降スペースは荷物・選手の乗降に利用できますが、長時間駐車はご遠慮ください。</li><li>満車の場合はコインパーキング等へ。道路や私有地への駐車は禁止です。</li></ul></div>
+<div class="rule-topic"><h4>昼食について</h4><ul><li>お弁当注文チームは昼頃のアナウンス後、受付で引き取ってください。</li><li>お弁当代はチーム受付時に徴収します。</li><li>空箱は14:00までに受付へお持ちください。</li></ul></div>
+<div class="rule-topic"><h4>試合中の注意事項</h4><ul><li>セルフジャッジ：線審の見落としがある場合も、選手の自己申告によるスムーズな運営にご協力ください。</li><li>人数不足：試合開始時の人数不足でも試合は成立。他チームからの助っ人も歓迎します。</li></ul></div></div>
+
+<div class="card"><h3>参加チーム（16チーム）</h3><div class="table-wrap"><table class="team-list"><thead><tr><th>番号</th><th>チーム名</th><th>略称</th><th>都道府県</th></tr></thead><tbody><tr><td>1</td><td>Kutani</td><td><span class="team-abbr">Kutani</span></td><td>石川県</td></tr><tr><td>2</td><td>白虎隊</td><td><span class="team-abbr">白虎隊</span></td><td>石川県</td></tr><tr><td>3</td><td>ORACCHA</td><td><span class="team-abbr">ORACCHA</span></td><td>富山県</td></tr><tr><td>4</td><td>Plus Ultra</td><td><span class="team-abbr">Plus Ultra</span></td><td>富山県</td></tr><tr><td>5</td><td>RE:BOOT!</td><td><span class="team-abbr">RE:BOOT!</span></td><td>新潟県</td></tr><tr><td>6</td><td>Dandelion</td><td><span class="team-abbr">Dandelion</span></td><td>新潟県</td></tr><tr><td>7</td><td>BigBlue2nd</td><td><span class="team-abbr">BigBlue</span></td><td>新潟県</td></tr><tr><td>8</td><td>Regends</td><td><span class="team-abbr">Regends</span></td><td>新潟県</td></tr><tr><td>9</td><td>NEXUS BEAT</td><td><span class="team-abbr">NEXUSBEAT</span></td><td>長野県</td></tr><tr><td>10</td><td>Re:RISE</td><td><span class="team-abbr">Re:RISE</span></td><td>長野県</td></tr><tr><td>11</td><td>ガンバNEXUS</td><td><span class="team-abbr">ガンバ</span></td><td>岐阜県</td></tr><tr><td>12</td><td>DRAGONBALL🄬</td><td><span class="team-abbr">DRAGONBALL</span></td><td>愛知県</td></tr><tr><td>13</td><td>Rush</td><td><span class="team-abbr">Rush</span></td><td>滋賀県</td></tr><tr><td>14</td><td>甲賀流忍者火影</td><td><span class="team-abbr">火影</span></td><td>滋賀県</td></tr><tr><td>15</td><td>Tsuruga.N.JR</td><td><span class="team-abbr">Tsuruga</span></td><td>福井県</td></tr><tr><td>16</td><td>E.Z-Vision</td><td><span class="team-abbr">E.Z-Vision</span></td><td>福井県</td></tr></tbody></table></div></div></section>
+<section class="panel" id="matches"><div class="section-toolbar"><h2 class="section-title">対戦表</h2><button class="view-toggle selected" type="button" id="scheduleViewToggle" aria-pressed="true">拡大表示</button></div><div class="card schedule-card"><div id="scheduleList" class="schedule-list overview"></div><div class="table-wrap timeline-seed"><table class="timeline"><thead><tr><th class="">時間</th><th>試合数</th><th class="court-head-a">Aコート</th><th class="court-head-b">Bコート</th></tr></thead><tbody><tr><td class="time">08:50</td><td class="game-count">予選1<br>予選2</td><td class="court-cell-a"><span class="game">NEXUS BEAT vs Rush</span></td><td class="court-cell-b"><span class="game">ガンバNEXUS vs 甲賀流忍者火影</span></td></tr><tr><td class="time">08:59</td><td class="game-count">予選3<br>予選4</td><td class="court-cell-a"><span class="game">RE:BOOT! vs 白虎隊</span></td><td class="court-cell-b"><span class="game">Regends vs Re:RISE</span></td></tr><tr><td class="time">09:08</td><td class="game-count">予選5<br>予選6</td><td class="court-cell-a"><span class="game">Plus Ultra vs Tsuruga.N.JR</span></td><td class="court-cell-b"><span class="game">Dandelion vs Kutani</span></td></tr><tr><td class="time">09:17</td><td class="game-count">予選7<br>予選8</td><td class="court-cell-a"><span class="game">BigBlue2nd vs E.Z-Vision</span></td><td class="court-cell-b"><span class="game">ORACCHA vs DRAGONBALL🄬</span></td></tr><tr><td class="time">09:26</td><td class="game-count">予選9<br>予選10</td><td class="court-cell-a"><span class="game">Kutani vs Rush</span></td><td class="court-cell-b"><span class="game">Dandelion vs NEXUS BEAT</span></td></tr><tr><td class="time">09:35</td><td class="game-count">予選11<br>予選12</td><td class="court-cell-a"><span class="game">甲賀流忍者火影 vs DRAGONBALL🄬</span></td><td class="court-cell-b"><span class="game">RE:BOOT! vs E.Z-Vision</span></td></tr><tr><td class="time">09:44</td><td class="game-count">予選13<br>予選14</td><td class="court-cell-a"><span class="game">ORACCHA vs 白虎隊</span></td><td class="court-cell-b"><span class="game">Plus Ultra vs ガンバNEXUS</span></td></tr><tr><td class="time">09:53</td><td class="game-count">予選15<br>予選16</td><td class="court-cell-a"><span class="game">BigBlue2nd vs Re:RISE</span></td><td class="court-cell-b"><span class="game">Regends vs Tsuruga.N.JR</span></td></tr><tr><td class="time">10:02</td><td class="game-count">予選17<br>予選18</td><td class="court-cell-a"><span class="game">Dandelion vs ガンバNEXUS</span></td><td class="court-cell-b"><span class="game">ORACCHA vs Rush</span></td></tr><tr><td class="time">10:10</td><td class="game-count">予選19<br>予選20</td><td class="court-cell-a"><span class="game">Regends vs NEXUS BEAT</span></td><td class="court-cell-b"><span class="game">Tsuruga.N.JR vs DRAGONBALL🄬</span></td></tr><tr><td class="time">10:19</td><td class="game-count">予選21<br>予選22</td><td class="court-cell-a"><span class="game">RE:BOOT! vs Kutani</span></td><td class="court-cell-b"><span class="game">BigBlue2nd vs Plus Ultra</span></td></tr><tr><td class="time">10:28</td><td class="game-count">予選23<br>予選24</td><td class="court-cell-a"><span class="game">甲賀流忍者火影 vs Re:RISE</span></td><td class="court-cell-b"><span class="game">白虎隊 vs E.Z-Vision</span></td></tr><tr><td class="time">10:37</td><td class="game-count">予選25<br>予選26</td><td class="court-cell-a"><span class="game">ガンバNEXUS vs BigBlue2nd</span></td><td class="court-cell-b"><span class="game">RE:BOOT! vs Rush</span></td></tr><tr><td class="time">10:46</td><td class="game-count">予選27<br>予選28</td><td class="court-cell-a"><span class="game">Regends vs E.Z-Vision</span></td><td class="court-cell-b"><span class="game">Dandelion vs 白虎隊</span></td></tr><tr><td class="time">10:55</td><td class="game-count">予選29<br>予選30</td><td class="court-cell-a"><span class="game">ORACCHA vs 甲賀流忍者火影</span></td><td class="court-cell-b"><span class="game">Re:RISE vs Kutani</span></td></tr><tr><td class="time">11:04</td><td class="game-count">予選31<br>予選32</td><td class="court-cell-a"><span class="game">Plus Ultra vs DRAGONBALL🄬</span></td><td class="court-cell-b"><span class="game">NEXUS BEAT vs Tsuruga.N.JR</span></td></tr><tr><td class="time">11:13</td><td class="game-count">予選33<br>予選34</td><td class="court-cell-a"><span class="game">Regends vs ガンバNEXUS</span></td><td class="court-cell-b"><span class="game">Re:RISE vs Rush</span></td></tr><tr><td class="time">11:22</td><td class="game-count">予選35<br>予選36</td><td class="court-cell-a"><span class="game">RE:BOOT! vs ORACCHA</span></td><td class="court-cell-b"><span class="game">BigBlue2nd vs Kutani</span></td></tr><tr><td class="time">12:20</td><td class="game-count">予選37<br>予選38</td><td class="court-cell-a"><span class="game">白虎隊 vs Tsuruga.N.JR</span></td><td class="court-cell-b"><span class="game">NEXUS BEAT vs E.Z-Vision</span></td></tr><tr><td class="time">12:29</td><td class="game-count">予選39<br>予選40</td><td class="court-cell-a"><span class="game">Dandelion vs DRAGONBALL🄬</span></td><td class="court-cell-b"><span class="game">甲賀流忍者火影 vs Plus Ultra</span></td></tr><tr><td class="time">12:38</td><td class="game-count">予選41<br>予選42</td><td class="court-cell-a"><span class="game">Kutani vs E.Z-Vision</span></td><td class="court-cell-b"><span class="game">BigBlue2nd vs 白虎隊</span></td></tr><tr><td class="time">12:47</td><td class="game-count">予選43<br>予選44</td><td class="court-cell-a"><span class="game">Regends vs Plus Ultra</span></td><td class="court-cell-b"><span class="game">RE:BOOT! vs 甲賀流忍者火影</span></td></tr><tr><td class="time">12:56</td><td class="game-count">予選45<br>予選46</td><td class="court-cell-a"><span class="game">Dandelion vs Tsuruga.N.JR</span></td><td class="court-cell-b"><span class="game">ORACCHA vs Re:RISE</span></td></tr><tr><td class="time">13:05</td><td class="game-count">予選47<br>予選48</td><td class="court-cell-a"><span class="game">Rush vs DRAGONBALL🄬</span></td><td class="court-cell-b"><span class="game">NEXUS BEAT vs ガンバNEXUS</span></td></tr><tr><td class="time">13:35</td><td class="game-count">決勝T1<br>決勝T2</td><td class="court-cell-a"><span class="game">予選1位 vs 予選16位</span></td><td class="court-cell-b"><span class="game">予選8位 vs 予選9位</span></td></tr><tr><td class="time">13:45</td><td class="game-count">決勝T3<br>決勝T4</td><td class="court-cell-a"><span class="game">予選5位 vs 予選12位</span></td><td class="court-cell-b"><span class="game">予選4位 vs 予選13位</span></td></tr><tr><td class="time">13:55</td><td class="game-count">決勝T5<br>決勝T6</td><td class="court-cell-a"><span class="game">予選3位 vs 予選14位</span></td><td class="court-cell-b"><span class="game">予選6位 vs 予選11位</span></td></tr><tr><td class="time">14:05</td><td class="game-count">決勝T7<br>決勝T8</td><td class="court-cell-a"><span class="game">予選7位 vs 予選10位</span></td><td class="court-cell-b"><span class="game">予選2位 vs 予選15位</span></td></tr><tr><td class="time">14:15</td><td class="game-count">決勝T20<br>決勝T21</td><td class="court-cell-a"><span class="game">49敗者 vs 50敗者</span></td><td class="court-cell-b"><span class="game">51敗者 vs 52敗者</span></td></tr><tr><td class="time">14:25</td><td class="game-count">決勝T22<br>決勝T23</td><td class="court-cell-a"><span class="game">53敗者 vs 54敗者</span></td><td class="court-cell-b"><span class="game">55敗者 vs 56敗者</span></td></tr><tr><td class="time">14:35</td><td class="game-count">決勝T9<br>決勝T10</td><td class="court-cell-a"><span class="game">49勝者 vs 50勝者</span></td><td class="court-cell-b"><span class="game">51勝者 vs 52勝者</span></td></tr><tr><td class="time">14:45</td><td class="game-count">決勝T11<br>決勝T12</td><td class="court-cell-a"><span class="game">53勝者 vs 54勝者</span></td><td class="court-cell-b"><span class="game">55勝者 vs 56勝者</span></td></tr><tr><td class="time">14:55</td><td class="game-count">決勝T28<br>決勝T29</td><td class="court-cell-a"><span class="game">9～12位①敗者 vs 9～12位②敗者</span></td><td class="court-cell-b"><span class="game">9～12位③敗者 vs 9～12位④敗者</span></td></tr><tr><td class="time">15:05</td><td class="game-count">決勝T24<br>決勝T25</td><td class="court-cell-a"><span class="game">1回戦①勝 vs 1回戦②勝</span></td><td class="court-cell-b"><span class="game">1回戦③勝 vs 1回戦④勝</span></td></tr><tr><td class="time">15:15</td><td class="game-count">決勝T13<br>決勝T14</td><td class="court-cell-a"><span class="game">57勝者 vs 58勝者</span></td><td class="court-cell-b"><span class="game">59勝者 vs 60勝者</span></td></tr><tr><td class="time">15:25</td><td class="game-count">決勝T16<br>決勝T17</td><td class="court-cell-a"><span class="game">57敗者 vs 58敗者</span></td><td class="court-cell-b"><span class="game">59敗者 vs 60敗者</span></td></tr><tr><td class="time">15:35</td><td class="game-count">決勝T30<br>決勝T31</td><td class="court-cell-a"><span class="game">準決勝①勝 vs 準決勝②勝</span></td><td class="court-cell-b"><span class="game">準決勝①負 vs 準決勝②負</span></td></tr><tr><td class="time">15:45</td><td class="game-count">決勝T26<br>決勝T27</td><td class="court-cell-a"><span class="game">準決勝①勝 vs 準決勝②勝</span></td><td class="court-cell-b"><span class="game">準決勝①負 vs 準決勝②負</span></td></tr><tr><td class="time">15:55</td><td class="game-count">決勝T18<br>決勝T19</td><td class="court-cell-a"><span class="game">準決勝①勝 vs 準決勝②勝</span></td><td class="court-cell-b"><span class="game">準決勝①負 vs 準決勝②負</span></td></tr><tr><td class="time">16:05</td><td class="game-count">決勝T15<br>3位決定戦</td><td class="court-cell-a"><span class="game">61勝者 vs 62勝者</span></td><td class="court-cell-b"><span class="game">準決勝①敗者 vs 準決勝②敗者</span></td></tr></tbody></table></div></div></section>
+<section class="panel overview" id="league"><div class="section-toolbar"><h2 class="section-title">予選リーグ｜星取表</h2><button class="view-toggle selected" type="button" id="leagueViewToggle" aria-pressed="true">拡大表示</button></div>
+<div class="card league-card"><p class="league-legend">🌸 対戦なし　－ 試合前　○ 勝ち　● 負け　△ 引き分け</p><p class="league-overview-note">上の番号は左のチーム番号に対応しています。</p><div class="table-wrap league-matrix-wrap"><table class="matrix"><thead><tr></tr></thead><tbody></tbody></table></div><p class="muted"><strong>勝ち点：</strong>勝ち２点、引き分け１点、負け０点</p></div></section>
+<section class="panel" id="standings"><h2 class="section-title">予選順位</h2><div class="card"><h3>順位の決定方法</h3><ol class="rule-list compact-rules"><li><span>勝ち点の多い順</span><small>勝ち：2点 ／ 分け：1点 ／ 負け：0点</small></li><li>自チーム内野人数の多い順</li><li>相手チーム内野人数の少ない順</li><li>キャプテンのじゃんけん1発勝負</li></ol></div><div class="card"><h3>予選順位表</h3><p class="muted rank-status-note" id="prelimRankStatus" aria-live="polite">予選全48試合の終了後に順位を表示します。</p><div id="standingsMobileResults" class="mobile-result-list"></div><div class="table-wrap desktop-wide"><table><thead><tr><th>順位</th><th>チーム名</th><th>勝ち</th><th>負け</th><th>引き分け</th><th>勝ち点</th><th>自チーム内野人数</th><th>相手チーム内野人数</th></tr></thead><tbody></tbody></table></div></div></section>
 <section class="panel" id="final"><h2 class="section-title">決勝トーナメント</h2>
 <div class="notice">予選順位1位～16位によるトーナメントです。勝者は次のラウンドへ、敗者は各順位決定戦へ進みます。</div>
 <div class="card"><div class="bracket-board" style="grid-template-columns:repeat(4,minmax(190px,1fr))"><svg class="bracket-lines" aria-hidden="true"></svg><div class="bracket-col"><h4>1回戦</h4><div class="bracket-match" data-match="main-49">
@@ -270,16 +609,16 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
       <div class="bracket-team" data-side="b" data-source="main-50-W">50勝者</div>
     </div><div class="bracket-match" data-match="main-58">
       <span class="match-no">決勝T10</span>
-      <div class="bracket-team" data-side="a" data-source="main-51-W">50勝者</div>
-      <div class="bracket-team" data-side="b" data-source="main-52-W">51勝者</div>
+      <div class="bracket-team" data-side="a" data-source="main-51-W">51勝者</div>
+      <div class="bracket-team" data-side="b" data-source="main-52-W">52勝者</div>
     </div><div class="bracket-match" data-match="main-59">
       <span class="match-no">決勝T11</span>
-      <div class="bracket-team" data-side="a" data-source="main-53-W">51勝者</div>
-      <div class="bracket-team" data-side="b" data-source="main-54-W">52勝者</div>
+      <div class="bracket-team" data-side="a" data-source="main-53-W">53勝者</div>
+      <div class="bracket-team" data-side="b" data-source="main-54-W">54勝者</div>
     </div><div class="bracket-match" data-match="main-60">
       <span class="match-no">決勝T12</span>
-      <div class="bracket-team" data-side="a" data-source="main-55-W">52勝者</div>
-      <div class="bracket-team" data-side="b" data-source="main-56-W">53勝者</div>
+      <div class="bracket-team" data-side="a" data-source="main-55-W">55勝者</div>
+      <div class="bracket-team" data-side="b" data-source="main-56-W">56勝者</div>
     </div></div><div class="bracket-col"><h4>準決勝</h4><div class="bracket-match" data-match="main-61">
       <span class="match-no">決勝T13</span>
       <div class="bracket-team" data-side="a" data-source="main-57-W">57勝者</div>
@@ -292,18 +631,20 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
       <span class="match-no">決勝T15</span>
       <div class="bracket-team" data-side="a" data-source="main-61-W">61勝者</div>
       <div class="bracket-team" data-side="b" data-source="main-62-W">62勝者</div>
-    </div></div><div class="third-place-box"><h4>3位・4位決定</h4><p class="muted">準決勝の敗者同士</p><div class="bracket-match" data-match="p34">
-<span class="match-no">3位決定戦</span>
-<div class="bracket-team" data-side="a" data-source="main-61-L">準決勝①敗者</div>
-<div class="bracket-team" data-side="b" data-source="main-62-L">準決勝②敗者</div>
-</div></div></div>
-<div class="card" id="final-ranking"><h3>最終順位</h3>
-<p class="muted">順位決定戦の結果がそろうと、自動で順位を表示します。</p>
-<div class="table-wrap"><table><thead><tr><th>順位</th><th>チーム名</th><th>確定状況</th></tr></thead>
-<tbody id="finalRankingBody"><tr><td colspan="3">試合結果の入力後に自動集計します。</td></tr></tbody></table></div></div>
+    </div>
+<div class="third-place-box">
+  <h4>3位・4位決定戦</h4>
+  <p class="muted">準決勝の敗者同士</p>
+  <div class="bracket-match" data-match="p34">
+    <span class="match-no">3位決定戦</span>
+    <div class="bracket-team" data-side="a" data-source="main-61-L">準決勝①敗者</div>
+    <div class="bracket-team" data-side="b" data-source="main-62-L">準決勝②敗者</div>
+  </div>
+</div></div></div></div>
+
 </section><section class="panel" id="place58"><h2 class="section-title">5位～8位決定戦</h2>
-<div class="notice">決勝トーナメント準々決勝で敗れた4チームが出場します。準決勝の勝者で5・6位、敗者で7・8位を決定します。</div>
-<div class="card"><div class="bracket-board" style="grid-template-columns:repeat(2,minmax(190px,1fr))"><svg class="bracket-lines" aria-hidden="true"></svg><div class="bracket-col"><h4>準決勝</h4><div class="bracket-match" data-match="p58-1">
+<div class="notice">決勝トーナメント2回戦の敗者4チームが出場し、3回戦の勝者は5・6位決定戦へ、敗者は7・8位決定戦へ進みます。</div>
+<div class="card"><div class="bracket-board" style="grid-template-columns:repeat(2,minmax(190px,1fr))"><svg class="bracket-lines" aria-hidden="true"></svg><div class="bracket-col"><h4>3回戦</h4><div class="bracket-match" data-match="p58-1">
       <span class="match-no">決勝T16</span>
       <div class="bracket-team" data-side="a" data-source="main-57-L">57敗者</div>
       <div class="bracket-team" data-side="b" data-source="main-58-L">58敗者</div>
@@ -311,17 +652,17 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
       <span class="match-no">決勝T17</span>
       <div class="bracket-team" data-side="a" data-source="main-59-L">59敗者</div>
       <div class="bracket-team" data-side="b" data-source="main-60-L">60敗者</div>
-    </div></div><div class="bracket-col"><h4>5・6位／7・8位決定戦</h4><div class="bracket-match" data-match="p58-3">
+    </div></div><div class="bracket-col"><h4>5・6位決定戦</h4><div class="bracket-match" data-match="p58-3">
       <span class="match-no">決勝T18</span>
-      <div class="bracket-team" data-side="a" data-source="p58-1-W">準決勝①勝</div>
-      <div class="bracket-team" data-side="b" data-source="p58-2-W">準決勝②勝</div>
+      <div class="bracket-team" data-side="a" data-source="p58-1-W">3回戦①勝</div>
+      <div class="bracket-team" data-side="b" data-source="p58-2-W">3回戦②勝</div>
     </div><div class="bracket-match" data-match="p58-4">
       <span class="match-no">決勝T19</span>
-      <div class="bracket-team" data-side="a" data-source="p58-1-L">準決勝①負</div>
-      <div class="bracket-team" data-side="b" data-source="p58-2-L">準決勝②負</div>
+      <div class="bracket-team" data-side="a" data-source="p58-1-L">3回戦①負</div>
+      <div class="bracket-team" data-side="b" data-source="p58-2-L">3回戦②負</div>
     </div></div></div></div></section><section class="panel" id="place912"><h2 class="section-title">9位～12位決定戦</h2>
-<div class="notice">決勝トーナメント1回戦で敗れた8チームが出場します。1回戦の敗者は13位～16位決定戦へ進み、勝者4チームで9位～12位を決定します。</div>
-<div class="card"><div class="bracket-board" style="grid-template-columns:repeat(3,minmax(190px,1fr))"><svg class="bracket-lines" aria-hidden="true"></svg><div class="bracket-col"><h4>1回戦</h4><div class="bracket-match" data-match="p912-1">
+<div class="notice">決勝トーナメント1回戦の敗者8チームが2回戦に出場します。2回戦の勝者は3回戦へ、敗者は13〜16位決定戦へ進みます。</div>
+<div class="card"><div class="bracket-board" style="grid-template-columns:repeat(3,minmax(190px,1fr))"><svg class="bracket-lines" aria-hidden="true"></svg><div class="bracket-col"><h4>2回戦</h4><div class="bracket-match" data-match="p912-1">
       <span class="match-no">決勝T20</span>
       <div class="bracket-team" data-side="a" data-source="main-49-L">49敗者</div>
       <div class="bracket-team" data-side="b" data-source="main-50-L">50敗者</div>
@@ -337,25 +678,25 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
       <span class="match-no">決勝T23</span>
       <div class="bracket-team" data-side="a" data-source="main-55-L">55敗者</div>
       <div class="bracket-team" data-side="b" data-source="main-56-L">56敗者</div>
-    </div></div><div class="bracket-col"><h4>準決勝</h4><div class="bracket-match" data-match="p912-5">
+    </div></div><div class="bracket-col"><h4>3回戦</h4><div class="bracket-match" data-match="p912-5">
       <span class="match-no">決勝T24</span>
-      <div class="bracket-team" data-side="a" data-source="p912-1-W">1回戦①勝</div>
-      <div class="bracket-team" data-side="b" data-source="p912-2-W">1回戦②勝</div>
+      <div class="bracket-team" data-side="a" data-source="p912-1-W">2回戦①勝</div>
+      <div class="bracket-team" data-side="b" data-source="p912-2-W">2回戦②勝</div>
     </div><div class="bracket-match" data-match="p912-6">
       <span class="match-no">決勝T25</span>
-      <div class="bracket-team" data-side="a" data-source="p912-3-W">1回戦③勝</div>
-      <div class="bracket-team" data-side="b" data-source="p912-4-W">1回戦④勝</div>
-    </div></div><div class="bracket-col"><h4>9・10位／11・12位決定戦</h4><div class="bracket-match" data-match="p912-7">
+      <div class="bracket-team" data-side="a" data-source="p912-3-W">2回戦③勝</div>
+      <div class="bracket-team" data-side="b" data-source="p912-4-W">2回戦④勝</div>
+    </div></div><div class="bracket-col"><h4>9・10位決定戦</h4><div class="bracket-match" data-match="p912-7">
       <span class="match-no">決勝T26</span>
-      <div class="bracket-team" data-side="a" data-source="p912-5-W">準決勝①勝</div>
-      <div class="bracket-team" data-side="b" data-source="p912-6-W">準決勝②勝</div>
+      <div class="bracket-team" data-side="a" data-source="p912-5-W">3回戦①勝</div>
+      <div class="bracket-team" data-side="b" data-source="p912-6-W">3回戦②勝</div>
     </div><div class="bracket-match" data-match="p912-8">
       <span class="match-no">決勝T27</span>
-      <div class="bracket-team" data-side="a" data-source="p912-5-L">準決勝①負</div>
-      <div class="bracket-team" data-side="b" data-source="p912-6-L">準決勝②負</div>
+      <div class="bracket-team" data-side="a" data-source="p912-5-L">3回戦①負</div>
+      <div class="bracket-team" data-side="b" data-source="p912-6-L">3回戦②負</div>
     </div></div></div></div></section><section class="panel" id="place1316"><h2 class="section-title">13位～16位決定戦</h2>
-<div class="notice">9位～12位決定戦の1回戦で敗れた4チームが出場します。準決勝の勝者で13・14位、敗者で15・16位を決定します。</div>
-<div class="card"><div class="bracket-board" style="grid-template-columns:repeat(2,minmax(190px,1fr))"><svg class="bracket-lines" aria-hidden="true"></svg><div class="bracket-col"><h4>準決勝</h4><div class="bracket-match" data-match="p1316-1">
+<div class="notice">9〜12位決定戦の2回戦の敗者4チームが3回戦に出場し、13〜16位を決定します。</div>
+<div class="card"><div class="bracket-board" style="grid-template-columns:repeat(2,minmax(190px,1fr))"><svg class="bracket-lines" aria-hidden="true"></svg><div class="bracket-col"><h4>3回戦</h4><div class="bracket-match" data-match="p1316-1">
       <span class="match-no">決勝T28</span>
       <div class="bracket-team" data-side="a" data-source="p912-1-L">9～12位①敗者</div>
       <div class="bracket-team" data-side="b" data-source="p912-2-L">9～12位②敗者</div>
@@ -363,15 +704,16 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
       <span class="match-no">決勝T29</span>
       <div class="bracket-team" data-side="a" data-source="p912-3-L">9～12位③敗者</div>
       <div class="bracket-team" data-side="b" data-source="p912-4-L">9～12位④敗者</div>
-    </div></div><div class="bracket-col"><h4>13・14位／15・16位決定戦</h4><div class="bracket-match" data-match="p1316-3">
+    </div></div><div class="bracket-col"><h4>13・14位決定戦</h4><div class="bracket-match" data-match="p1316-3">
       <span class="match-no">決勝T30</span>
-      <div class="bracket-team" data-side="a" data-source="p1316-1-W">準決勝①勝</div>
-      <div class="bracket-team" data-side="b" data-source="p1316-2-W">準決勝②勝</div>
+      <div class="bracket-team" data-side="a" data-source="p1316-1-W">3回戦①勝</div>
+      <div class="bracket-team" data-side="b" data-source="p1316-2-W">3回戦②勝</div>
     </div><div class="bracket-match" data-match="p1316-4">
       <span class="match-no">決勝T31</span>
-      <div class="bracket-team" data-side="a" data-source="p1316-1-L">準決勝①負</div>
-      <div class="bracket-team" data-side="b" data-source="p1316-2-L">準決勝②負</div>
+      <div class="bracket-team" data-side="a" data-source="p1316-1-L">3回戦①負</div>
+      <div class="bracket-team" data-side="b" data-source="p1316-2-L">3回戦②負</div>
     </div></div></div></div></section>
+<section class="panel" id="ranking"><h2 class="section-title">最終順位</h2><div class="card" id="final-ranking"><p class="rank-intro">順位決定戦の結果から、1位〜16位までを自動集計します。</p><div class="table-wrap"><table class="final-rank-table"><thead><tr><th>順位</th><th>チーム名</th><th>結果</th></tr></thead><tbody id="finalRankingBody"></tbody></table></div></div></section>
 <section class="panel" id="admin">
   <h2 class="section-title">運営専用・試合結果入力</h2>
   <div class="notice">運営スタッフ用の入力画面です。運営ログイン後にのみ表示される入力画面です。Google Apps Scriptを接続すると、入力結果を全端末のサイトへ共有できます。</div>
@@ -386,7 +728,7 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
   </div>
   <div class="card">
     <div class="admin-toolbar">
-      <div><h3 style="margin:0">試合結果入力</h3><div class="muted">予選48試合＋順位決定トーナメント31試合</div></div>
+      <div><h3 style="margin:0">試合結果入力</h3><div class="muted">予選48試合＋順位決定トーナメント32試合</div></div>
       <select id="adminFilter" class="admin-input compact"><option value="all">すべての試合</option><option value="prelim">予選リーグ</option><option value="bracket">決勝・順位決定戦</option><option value="done">結果入力済み</option></select>
     </div>
     <div id="adminMatches"></div>
@@ -404,11 +746,16 @@ footer button{border:1px solid #f4dce7;background:#ffffff14;color:#fff;padding:8
 <footer><div class="wrap">第２回 九谷杯<br/>SPRING DODGEBALL CUP · 2027.04.04<div style="margin-top:14px"><button id="adminLoginBtn" type="button">運営ログイン</button></div></div></footer>
 <script>
 
-const API_DEFAULT = "https://script.google.com/macros/s/AKfycbw1PybubbBiHoqXfixqHwX9djwy3rqQH2X5G1OsO80iSIGYMIizBQdfOmgvout-DMEt/exec";
+const API_DEFAULT = "https://script.google.com/macros/s/AKfycbw2YRDdmsFKM_U0kN5HE1BznOuzEzePFHnO0_VV9HcER_OOS0nrMsTGCZZszbjBOIKv/exec";
+const PREVIOUS_API_DEFAULT = "https://script.google.com/macros/s/AKfycbw1PybubbBiHoqXfixqHwX9djwy3rqQH2X5G1OsO80iSIGYMIizBQdfOmgvout-DMEt/exec";
+const PREVIEW_MODE = false;
+const TEAM_NAMES = ["Kutani", "白虎隊", "ORACCHA", "Plus Ultra", "RE:BOOT!", "Dandelion", "BigBlue2nd", "Regends", "NEXUS BEAT", "Re:RISE", "ガンバNEXUS", "DRAGONBALL🄬", "Rush", "甲賀流忍者火影", "Tsuruga.N.JR", "E.Z-Vision"];
+
 const DATA_KEY = "kutaniCupResultsV2";
 let matchRecords = [];
 let results = {};
 let connected = false;
+let connectedUrl = "";
 let adminUnlocked = false;
 const ADMIN_KEY_STORAGE = "kutaniAdminKey";
 
@@ -429,21 +776,24 @@ document.querySelector('nav').addEventListener('click',e=>{
 window.addEventListener('hashchange',()=>showPanel(location.hash.slice(1)||'guidelines',false));
 
 
+function slotLabels(cell){
+ if(!cell)return [];
+ return [...cell.childNodes].reduce((parts,node)=>{
+   if(node.nodeName==='BR')parts.push('');
+   else parts[parts.length-1]+=node.textContent||'';
+   return parts;
+ },['']).map(x=>x.trim()).filter(Boolean);
+}
 function getPrelimRecords(){
- const rows=[...document.querySelectorAll('#matches .timeline tbody tr')];
  const list=[];
- rows.forEach(row=>{
-   const cells=row.querySelectorAll('td');
-   const time=cells[0]?.textContent.trim()||'';
-   const gameCells=[cells[2],cells[3]];
-   gameCells.forEach((cell,idx)=>{
-     const label=(cells[1]?.innerText||'').split('\n')[idx]||'';
-     const txt=cell?.innerText.trim()||'';
-     const parts=txt.split(/\s+vs\s+/i);
-     if(parts.length===2){
-       const n=Number((label.match(/\d+/)||[])[0]);
-       if(n) list.push({id:'prelim-'+n,number:'予選'+n,phase:'prelim',time,court:idx===0?'Aコート':'Bコート',a:parts[0],b:parts[1]});
-     }
+ document.querySelectorAll('#matches .timeline tbody tr').forEach(row=>{
+   const cells=row.querySelectorAll('td'), time=cells[0]?.textContent.trim()||'';
+   const labels=slotLabels(cells[1]);
+   [cells[2],cells[3]].forEach((cell,idx)=>{
+     const label=labels[idx]||'', n=label.match(/^予選(\d+)$/);
+     if(!n)return;
+     const parts=(cell?.textContent.trim()||'').split(/\s+vs\s+/i);
+     if(parts.length===2)list.push({id:'prelim-'+n[1],number:label,phase:'prelim',time,court:idx===0?'Aコート':'Bコート',a:parts[0],b:parts[1]});
    });
  });
  return list;
@@ -472,7 +822,7 @@ function renderAdmin(){
  });
  root.innerHTML=list.map(m=>{
    const r=results[m.id]||{};
-   const a=r.teamA||m.a,b=r.teamB||m.b;
+   const a=TEAM_NAMES.includes(r.teamA)?r.teamA:m.a,b=TEAM_NAMES.includes(r.teamB)?r.teamB:m.b;
    const st=r.status||'試合前';
    return `<div class="admin-match" data-admin-match="${safeText(m.id)}">
     <div class="admin-match-head"><b>${safeText(m.number)} ${m.phase==='prelim'?'・'+safeText(m.time)+' '+safeText(m.court):'・順位決定戦'}</b><span class="status-chip ${st==='終了'?'done':st==='試合前'?'live':''}">${safeText(st)}</span></div>
@@ -483,7 +833,7 @@ function renderAdmin(){
       <div class="team-name">${safeText(b)}</div>
     </div>
     <div class="admin-extra">
-      <label>状態<select class="match-status"><option ${st==='試合前'?'selected':''}>試合前</option><option ${st==='試合前'?'selected':''}>試合前</option><option ${st==='終了'?'selected':''}>終了</option></select></label>
+      <label>状態<select class="match-status"><option ${st==='試合前'?'selected':''}>試合前</option><option ${st==='試合中'?'selected':''}>試合中</option><option ${st==='終了'?'selected':''}>終了</option></select></label>
       <label>A 内野人数<input type="number" min="0" class="inside-a" value="${r.insideA??''}" placeholder="人数"></label>
       <label>B 内野人数<input type="number" min="0" class="inside-b" value="${r.insideB??''}" placeholder="人数"></label>
     </div>
@@ -494,57 +844,80 @@ function collectAdmin(){
  document.querySelectorAll('[data-admin-match]').forEach(card=>{
    const id=card.dataset.adminMatch, old=results[id]||{};
    const vals=cls=>card.querySelector('.'+cls)?.value??'';
-   const meta=matchRecords.find(m=>m.id===id)||{}; results[id]={...old,teamA:old.teamA||meta.a||'',teamB:old.teamB||meta.b||'',scoreA:vals('score-a')===''?null:Number(vals('score-a')),scoreB:vals('score-b')===''?null:Number(vals('score-b')),status:vals('match-status'),insideA:vals('inside-a')===''?null:Number(vals('inside-a')),insideB:vals('inside-b')===''?null:Number(vals('inside-b'))};
+   const meta=matchRecords.find(m=>m.id===id)||{};
+   const values=['score-a','score-b','inside-a','inside-b'].map(k=>vals(k)===''?null:Number(vals(k)));
+   const status=vals('match-status');
+   if(!results[id] && status==='試合前' && values.every(v=>v==null))return;
+   const a=TEAM_NAMES.includes(meta.a)?meta.a:(TEAM_NAMES.includes(old.teamA)?old.teamA:'');
+   const b=TEAM_NAMES.includes(meta.b)?meta.b:(TEAM_NAMES.includes(old.teamB)?old.teamB:'');
+   results[id]={...old,teamA:a,teamB:b,scoreA:values[0],scoreB:values[1],status,insideA:values[2],insideB:values[3]};
  });
 }
 
-function matchResultView(rec, courtLabel){
+function syncBracketNames(){
+ matchRecords.filter(m=>m.phase==='bracket').forEach(m=>{
+   const card=document.querySelector('.bracket-match[data-match="'+m.id+'"]');
+   const rows=card?[...card.querySelectorAll(':scope > .bracket-team')]:[];
+   if(rows.length===2){m.a=rows[0].dataset.teamName||rows[0].childNodes[0]?.textContent.trim();m.b=rows[1].dataset.teamName||rows[1].childNodes[0]?.textContent.trim();}
+ });
+}
+function bracketLabel(id,fallback=''){
+ const finals={'main-63':'決勝','p34':'3・4位決定戦','p58-3':'5・6位決定戦','p58-4':'7・8位決定戦','p912-7':'9・10位決定戦','p912-8':'11・12位決定戦','p1316-3':'13・14位決定戦','p1316-4':'15・16位決定戦'};
+ if(finals[id])return finals[id];
+ const num=Number(id?.split('-').at(-1)),circ=['①','②','③','④','⑤','⑥','⑦','⑧'];
+ if(id?.startsWith('p912-'))return (num<=4?'2回戦':'3回戦')+circ[num<=4?num-1:num-5];
+ if(id?.startsWith('p58-')||id?.startsWith('p1316-'))return '3回戦'+circ[num-1];
+ return fallback;
+}
+function matchResultView(rec,court){
  const r=results[rec?.id]||{};
- const teamA=r.teamA||rec?.a||'未定', teamB=r.teamB||rec?.b||'未定';
+ const teamA=TEAM_NAMES.includes(r.teamA)?r.teamA:(rec?.a||'未定'), teamB=TEAM_NAMES.includes(r.teamB)?r.teamB:(rec?.b||'未定');
  const complete=r.status==='終了';
  let winner=-1;
  if(complete){
    const a=r.scoreA??r.insideA, b=r.scoreB??r.insideB;
-   if(a!=null&&b!=null&&a!==b) winner=a>b?0:1;
-   else if(r.insideA!=null&&r.insideB!=null&&r.insideA!==r.insideB) winner=r.insideA>r.insideB?0:1;
+   if(a!=null&&b!=null&&a!==b)winner=a>b?0:1;
+   else if(r.insideA!=null&&r.insideB!=null&&r.insideA!==r.insideB)winner=r.insideA>r.insideB?0:1;
  }
- const nA=r.insideA??'', nB=r.insideB??'';
- const player=(n)=>n!==''?`<span class="inside-count">${safeText(n)}<small>人</small></span>`:'<span class="inside-count pending">—</span>';
+ const countA=r.insideA??r.scoreA, countB=r.insideB??r.scoreB;
  const team=(name,side)=>{
-   const won=complete&&winner===side, lost=complete&&winner!==-1&&winner!==side;
+   const won=complete&&winner===side,lost=complete&&winner!==-1&&winner!==side;
+   const n=side===0?countA:countB;
    return `<div class="schedule-team ${won?'is-winner':''} ${lost?'is-loser':''}">
-     <span class="outcome">${won?'WIN':lost?'LOSE':complete?'DRAW':'予定'}</span>
-     <strong>${safeText(name)}</strong>${player(side===0?nA:nB)}
+     <div class="schedule-team-info"><strong>${safeText(name)}</strong>${complete?`<span class="outcome">${won?'WIN':lost?'LOSE':'DRAW'}</span>`:''}</div>
+     <span class="inside-count ${n==null?'pending':''}">${n==null?'—':safeText(n)}</span>
    </div>`;
  };
- return `<article class="court-result">
-   <div class="court-result-label">${safeText(courtLabel)}</div>
-   <div class="schedule-teams">${team(teamA,0)}<div class="versus">VS</div>${team(teamB,1)}</div>
+ return `<article class="court-result court-${court}" aria-label="${court==='a'?'Aコート':'Bコート'}">
+   <div class="schedule-match-meta"><span class="schedule-match-id">${safeText(bracketLabel(rec?.id,rec?.number||'試合'))}</span><span class="schedule-match-state ${complete?'done':''}">${complete?'終了':'予定'}</span></div>
+   <div class="schedule-teams">${team(teamA,0)}${team(teamB,1)}</div>
  </article>`;
 }
 function renderSchedule(){
- const root=document.getElementById('scheduleList');
- const tbody=document.querySelector('#matches .timeline tbody');
+ const root=document.getElementById('scheduleList'),tbody=document.querySelector('#matches .timeline tbody');
  if(!root||!tbody)return;
- const rows=[...tbody.querySelectorAll('tr')];
- root.innerHTML=rows.map((row,index)=>{
-   const cells=row.querySelectorAll('td');
-   const time=cells[0]?.textContent.trim()||'';
-   const labels=(cells[1]?.innerText||'').split('\n').map(x=>x.trim()).filter(Boolean);
-   const aText=cells[2]?.innerText.trim()||'';
-   const bText=cells[3]?.innerText.trim()||'';
-   const recA=matchRecords.find(m=>m.number===labels[0])||null;
-   const recB=matchRecords.find(m=>m.number===labels[1])||null;
-   const isPrelim=labels.some(x=>x.startsWith('予選'));
-   const slotLabel=isPrelim?`予選${index+1}`:(labels[0]||`試合${index+1}`);
-   return `<section class="schedule-slot">
-     <div class="schedule-slot-head"><time>${safeText(time)}</time><span>${safeText(slotLabel)}</span></div>
-     <div class="schedule-courts">
-       ${matchResultView(recA,'Aコート')}
-       ${matchResultView(recB,'Bコート')}
-     </div>
+ let previousPhase='';
+ root.innerHTML='<div class="schedule-court-heads"><span>Aコート</span><span>Bコート</span></div>'+[...tbody.querySelectorAll('tr')].map((row,index)=>{
+   const cells=row.querySelectorAll('td'),time=cells[0]?.textContent.trim()||'';
+   const labels=slotLabels(cells[1]);
+   const recA=matchRecords.find(m=>m.number===labels[0]), recB=matchRecords.find(m=>m.number===labels[1]);
+   const phase=labels.some(x=>x.startsWith('予選'))?'予選リーグ':'決勝・順位決定戦';
+   const pause=time==='10:10'?'<div class="schedule-break">時間調整枠（時刻要確認）</div>':time==='12:20'?'<div class="schedule-break">11:31〜12:20　昼休憩</div>':time==='13:35'?'<div class="schedule-break">13:14〜13:35　予選集計・順位確定</div>':'';
+   const heading=phase!==previousPhase?`<h3 class="schedule-phase"><span>${phase}</span></h3>`:'';
+   previousPhase=phase;
+   return pause+heading+`<section class="schedule-slot">
+     <div class="schedule-slot-head"><time>${safeText(time)}</time><span>第${index+1}試合</span></div>
+     <div class="schedule-courts">${matchResultView(recA,'a')}${matchResultView(recB,'b')}</div>
    </section>`;
- }).join('');
+ }).join('')+'<div class="schedule-break">16:20　閉会式 ／ 16:50　完全撤収</div>';
+}
+function prelimComplete(){
+ const matches=matchRecords.filter(m=>m.phase==='prelim');
+ return matches.length===48 && matches.every(m=>{
+   const r=results[m.id],a=r?.scoreA??r?.insideA,b=r?.scoreB??r?.insideB;
+   return r?.status==='終了' && a!=null && b!=null && a!=='' && b!=='' &&
+     Number.isFinite(Number(a)) && Number.isFinite(Number(b)) && Number(a)>=0 && Number(b)>=0;
+ });
 }
 function renderMobileStandings(){
  const teams=[...document.querySelectorAll('#guidelines .team-list tbody tr')].map(tr=>tr.children[1].textContent.trim());
@@ -562,30 +935,24 @@ function renderMobileStandings(){
  });
  const sorted=[...teams].sort((a,b)=>stats[b].pts-stats[a].pts||stats[b].own-stats[a].own||stats[a].opp-stats[b].opp);
  const stand=document.getElementById('standingsMobileResults');
+ if(stand&&!prelimComplete()){
+   stand.innerHTML=teams.map((_,i)=>`<article class="mobile-stat-card pending-rank"><div class="mobile-rank">${i+1}<small>位</small></div><div class="mobile-stat-main"><strong>-</strong></div><span class="rank-state">未確定</span></article>`).join('');
+   return;
+ }
  if(stand)stand.innerHTML=sorted.map((t,i)=>`<article class="mobile-stat-card">
    <div class="mobile-rank">${i+1}<small>位</small></div><div class="mobile-stat-main"><strong>${safeText(t)}</strong>
    <div class="mobile-stat-line"><span>勝 ${stats[t].w}</span><span>負 ${stats[t].l}</span><span>分 ${stats[t].d}</span><span>勝ち点 ${stats[t].pts}</span></div>
    <div class="mobile-stat-sub">自チーム内野 ${stats[t].own}人 ／ 相手チーム内野 ${stats[t].opp}人</div></div>
  </article>`).join('');
- const matrixRoot=document.getElementById('leagueMobileResults');
- if(matrixRoot)matrixRoot.innerHTML=teams.map(team=>{
-   const games=matchRecords.filter(m=>m.phase==='prelim'&&(m.a===team||m.b===team));
-   return `<article class="mobile-team-card"><h3>${safeText(team)}</h3><div class="mobile-game-list">${
-     games.map(m=>{
-       const r=results[m.id]||{}, opponent=m.a===team?m.b:m.a, sideA=m.a===team;
-       const complete=r.status==='終了';
-       const scoreA=r.scoreA??r.insideA, scoreB=r.scoreB??r.insideB;
-       const mine=sideA?scoreA:scoreB, theirs=sideA?scoreB:scoreA;
-       const outcome=complete&&mine!=null&&theirs!=null?(mine>theirs?'WIN':mine<theirs?'LOSE':'DRAW'):'予定';
-       return `<div class="mobile-game-row"><span>${safeText(m.number)}</span><strong>${safeText(opponent)}</strong><em class="${outcome.toLowerCase()}">${outcome}</em>${complete&&mine!=null&&theirs!=null?`<small>${mine} - ${theirs}</small>`:''}</div>`;
-     }).join('')
-   }</div></article>`;
- }).join('');
+
 }
 function updatePublic(){
+ renderLeagueAndStandings();
+ refreshBrackets();
+ syncBracketNames();
  renderSchedule();
  document.querySelectorAll('.bracket-match[data-match]').forEach(card=>{
-   const r=results[card.dataset.match]; if(!r)return;
+   const r=results[card.dataset.match]||{};
    const rows=[...card.querySelectorAll('.bracket-team')];
    if(rows.length!==2)return;
    const winScoreA=r.scoreA??r.insideA, winScoreB=r.scoreB??r.insideB;
@@ -602,27 +969,32 @@ function updatePublic(){
    });
    card.classList.toggle('has-winner',winner!==-1);
  });
- refreshBrackets();
- renderLeagueAndStandings();
  renderMobileStandings();
  renderFinalRanking();
  document.querySelectorAll('.bracket-board').forEach(drawBracketLines);renderBracketVisuals();
 }
 
 function refreshBrackets(){
- // resolve source slots from recorded results, including winner/loser.
- document.querySelectorAll('.bracket-team[data-source]').forEach(row=>{
-   const match= row.dataset.source.match(/^(.+)-(W|L)$/); if(!match)return;
-   const r=results[match[1]]; if(!r||r.status!=='終了')return;
-   const sa=r.scoreA??r.insideA, sb=r.scoreB??r.insideB;
-   if(sa==null||sb==null||sa===sb)return;
-   const card=document.querySelector('.bracket-match[data-match="'+match[1]+'"]');
-   if(!card)return;
-   const winnerIndex=sa>sb?0:1, wanted=match[2]==='W'?winnerIndex:1-winnerIndex;
-   const sourceRows=[...card.querySelectorAll('.bracket-team')];
-   const name=sourceRows[wanted]?.dataset.teamName||sourceRows[wanted]?.childNodes[0]?.textContent.trim()||sourceRows[wanted]?.textContent.trim()||'';
-   if(name){row.dataset.teamName=name;row.textContent=name;}
+ const rows=[...document.querySelectorAll('.bracket-team[data-source]')];
+ rows.forEach(row=>{
+   if(!row.dataset.placeholder)row.dataset.placeholder=row.textContent.trim();
+   delete row.dataset.teamName;
+   row.textContent=row.dataset.placeholder;
  });
+ for(let pass=0;pass<8;pass++){
+   rows.forEach(row=>{
+     const match=row.dataset.source.match(/^(.+)-(W|L)$/);if(!match)return;
+     const r=results[match[1]];if(!r||r.status!=='終了')return;
+     const sa=r.scoreA??r.insideA,sb=r.scoreB??r.insideB;
+     if(sa==null||sb==null||sa===sb)return;
+     const card=document.querySelector('.bracket-match[data-match="'+match[1]+'"]');
+     const wanted=match[2]==='W'?(sa>sb?0:1):(sa>sb?1:0);
+     const sourceRows=card?[...card.querySelectorAll(':scope > .bracket-team')]:[];
+     const savedName=wanted===0?r.teamA:r.teamB;
+     const name=TEAM_NAMES.includes(savedName)?savedName:sourceRows[wanted]?.dataset.teamName;
+     if(TEAM_NAMES.includes(name)){row.dataset.teamName=name;row.textContent=name;}
+   });
+ }
 }
 function refreshFirstRoundTeams(sorted){
  const pairings=[[1,16],[8,9],[5,12],[4,13],[3,14],[6,11],[7,10],[2,15]];
@@ -632,7 +1004,7 @@ function refreshFirstRoundTeams(sorted){
    const rows=[...card.querySelectorAll('.bracket-team')];
    [pair[0],pair[1]].forEach((rank,side)=>{
      const name=sorted[rank-1]||'予選'+rank+'位';
-     if(rows[side]){rows[side].textContent=name;rows[side].dataset.teamName=name;}
+     if(rows[side]){rows[side].textContent=name;rows[side].dataset.teamName=name;rows[side].dataset.seedRank=String(rank);}
    });
    const rec=matchRecords.find(m=>m.id===id);
    if(rec){rec.a=sorted[pair[0]-1]||rec.a;rec.b=sorted[pair[1]-1]||rec.b;}
@@ -654,10 +1026,12 @@ function renderLeagueAndStandings(){
    else{stats[a].d++;stats[b].d++;stats[a].pts++;stats[b].pts++;}
  });
  const sorted=[...teams].sort((a,b)=>stats[b].pts-stats[a].pts||stats[b].own-stats[a].own||stats[a].opp-stats[b].opp);
- refreshFirstRoundTeams(sorted);
+ const allDone=prelimComplete();
+ refreshFirstRoundTeams(allDone?sorted:[]);
+ document.getElementById('prelimRankStatus').textContent=allDone?'全予選試合終了':'予選全48試合の終了後に順位を表示します。';
  const body=document.querySelector('#standings tbody');
  if(body){
-   body.innerHTML=sorted.map((t,i)=>{const prev=sorted[i-1],same=prev&&stats[prev].pts===stats[t].pts&&stats[prev].own===stats[t].own&&stats[prev].opp===stats[t].opp;return `<tr><td>${same?'同率':i+1}</td><td>${safeText(t)}</td><td>${stats[t].w}</td><td>${stats[t].l}</td><td>${stats[t].d}</td><td>${stats[t].pts}</td><td>${stats[t].own}</td><td>${stats[t].opp}</td></tr>`;}).join('');
+   body.innerHTML=!allDone?teams.map((_,i)=>`<tr><td>${i+1}</td>${'<td>-</td>'.repeat(7)}</tr>`).join(''):sorted.map((t,i)=>{const prev=sorted[i-1],same=prev&&stats[prev].pts===stats[t].pts&&stats[prev].own===stats[t].own&&stats[prev].opp===stats[t].opp;return `<tr><td>${same?'同率':i+1}</td><td>${safeText(t)}</td><td>${stats[t].w}</td><td>${stats[t].l}</td><td>${stats[t].d}</td><td>${stats[t].pts}</td><td>${stats[t].own}</td><td>${stats[t].opp}</td></tr>`;}).join('');
  }
  // Render a complete 16-team round-robin-style matrix grid; only scheduled pairings are marked.
  const matrix=document.querySelector('#league .matrix');
@@ -665,7 +1039,7 @@ function renderLeagueAndStandings(){
    const head=matrix.querySelector('thead tr');
    const body=matrix.querySelector('tbody');
    if(head && body){
-     head.innerHTML='<th>チーム</th>'+teams.map(t=>`<th>${safeText(t)}</th>`).join('')+'<th class="sum">勝ち</th><th class="sum">負け</th><th class="sum">引き分け</th><th class="sum">勝ち点</th>';
+     head.innerHTML='<th>チーム</th>'+teams.map((t,i)=>`<th scope="col" title="${safeText(t)}" aria-label="${safeText(t)}"><span class="matrix-full-name">${safeText(t)}</span><span class="matrix-column-num">${i+1}</span></th>`).join('')+[['勝ち','勝'],['負け','負'],['引き分け','分'],['勝ち点','点']].map(([a,b])=>`<th class="sum" scope="col" title="${a}"><span class="matrix-full-name">${a}</span><span class="matrix-column-num">${b}</span></th>`).join('');
      // Keep every team column exactly the same width; the row-header and totals are separate fixed-width columns.
      let colgroup=matrix.querySelector('colgroup');
      if(!colgroup){colgroup=document.createElement('colgroup');matrix.insertBefore(colgroup,head.parentElement);}
@@ -676,15 +1050,16 @@ function renderLeagueAndStandings(){
          const m=matchRecords.find(x=>x.phase==='prelim'&&((x.a===team&&x.b===opponent)||(x.a===opponent&&x.b===team)));
          if(!m)return '<td class="not-scheduled" aria-label="対戦なし" title="対戦なし">🌸</td>';
          const r=results[m.id];
-         if(!r||r.status!=='終了')return '<td class="scheduled">予定</td>';
+         if(!r)return '<td class="scheduled">-</td>';
          const sa=r.scoreA??r.insideA, sb=r.scoreB??r.insideB;
-         if(sa==null||sb==null)return '<td class="scheduled">予定</td>';
+         if(sa==null||sb==null)return '<td class="scheduled">-</td>';
          const mine=m.a===team?sa:sb, theirs=m.a===team?sb:sa;
+         if(r.status!=='終了')return `<td class="scheduled" title="${mine}-${theirs}">${mine}-${theirs}</td>`;
          const mark=mine>theirs?'○':mine<theirs?'●':'△';
-         return `<td class="${mark==='○'?'matrix-win':mark==='●'?'matrix-loss':'matrix-draw'}" title="${mine}-${theirs}">${mark}</td>`;
+         return `<td class="${mark==='○'?'matrix-win':mark==='●'?'matrix-loss':'matrix-draw'}" title="${mine}-${theirs}"><span class="matrix-mark">${mark}</span><span class="matrix-score">${mine}-${theirs}</span></td>`;
        }).join('');
        const st=stats[team];
-       return `<tr><th>${safeText(team)}</th>${cells}<td class="sum">${st.w}</td><td class="sum">${st.l}</td><td class="sum">${st.d}</td><td class="sum">${st.pts}</td></tr>`;
+       return `<tr><th scope="row"><span class="matrix-row-num">${teams.indexOf(team)+1}</span><span>${safeText(team)}</span></th>${cells}<td class="sum">${st.w}</td><td class="sum">${st.l}</td><td class="sum">${st.d}</td><td class="sum">${st.pts}</td></tr>`;
      }).join('');
    }
  }
@@ -714,7 +1089,7 @@ function renderFinalRanking(){
  const byRank=new Map(placements);
  body.innerHTML=Array.from({length:16},(_,i)=>{
    const rank=i+1, team=byRank.get(rank);
-   return `<tr><td>${rank}位</td><td>${team?safeText(team):'—'}</td><td>${team?'確定':'未確定'}</td></tr>`;
+   return `<tr class="rank-row rank-${rank}"><td><span class="rank-medal">${rank}位</span></td><td>${team?safeText(team):'—'}</td><td><span class="rank-state">${team?(PREVIEW_MODE?'仮結果':'確定'):'未確定'}</span></td></tr>`;
  }).join('');
 }
 
@@ -722,86 +1097,138 @@ function renderFinalRanking(){
 function renderBracketVisuals(){
  document.querySelectorAll('.bracket-board').forEach(board=>{
    let host=board.parentElement.querySelector(':scope > .bracket-visual');
-   if(!host){host=document.createElement('div');host.className='bracket-visual';board.parentElement.insertBefore(host,board);}
+   if(!host){host=document.createElement('div');host.className='bracket-visual overview';board.parentElement.insertBefore(host,board);}
    const cols=[...board.querySelectorAll(':scope > .bracket-col')];
    if(!cols.length)return;
-   const width=660, left=8, colW=132, gap=25, cardH=58, top=38, bottom=26;
-   const maxMatches=Math.max(...cols.map(c=>c.querySelectorAll('.bracket-match').length));
-   const rowGap=Math.max(66,Math.min(92,680/Math.max(1,maxMatches)));
-   const height=top+maxMatches*rowGap+bottom;
-   const pos=new Map(), matches=[];
-   cols.forEach((col,ci)=>{
-     const cards=[...col.querySelectorAll('.bracket-match')];
-     const n=cards.length, x=left+ci*(colW+gap);
+   const esc=safeText,left=22,leafW=184,step=132,top=60,unit=106,leafOffset=25,rankW=138;
+   const firstX=left+leafW+step;
+   const rankMap={'main-63':'優勝','p58-3':'5位','p912-7':'9位','p1316-3':'13位','p34':'3位','p58-4':'7位','p912-8':'11位','p1316-4':'15位'};
+   const lower=board.querySelector('.third-place-box .bracket-match[data-match="p34"],.bracket-match[data-match="p58-4"],.bracket-match[data-match="p912-8"],.bracket-match[data-match="p1316-4"]');
+   const colCards=cols.map(col=>[...col.children].filter(el=>el.classList?.contains('bracket-match')&&el!==lower));
+   const pos=new Map(),matches=[];
+   let neutral='',red='',nodes='';
+   const path=(d,won=false,extra='')=>{
+     const p=`<path class="connector ${won?'won':''} ${extra}" d="${d}"/>`;
+     if(won)red+=p;else neutral+=p;
+   };
+   const cardsRows=card=>[...card.querySelectorAll(':scope > .bracket-team')];
+   const result=id=>results[id]||{};
+   const winIndex=id=>{
+     const r=result(id),a=r.scoreA??r.insideA,b=r.scoreB??r.insideB;
+     return r.status==='終了'&&a!=null&&b!=null&&a!==b?(a>b?0:1):-1;
+   };
+   const nameOf=(card,i)=>{
+     const row=cardsRows(card)[i],r=result(card.dataset.match);
+     const savedName=i===0?r.teamA:r.teamB;
+     return (TEAM_NAMES.includes(savedName)?savedName:null)||row?.dataset.teamName||row?.childNodes[0]?.textContent.trim()||'未定';
+   };
+   const fitted=(name,max,size=12)=>{
+     const length=[...String(name)].reduce((n,c)=>n+(/[\u3000-\uffff]/.test(c)?size:size*.58),0);
+     return length>max?`textLength="${max}" lengthAdjust="spacingAndGlyphs"`:'';
+   };
+   const sourceOf=(card,i)=>pos.get((cardsRows(card)[i]?.dataset.source||'').replace(/-W$/,''));
+   colCards.forEach((cards,ci)=>{
      cards.forEach((card,i)=>{
-       const cy=top+(i+.5)*(height-top-bottom)/n;
-       const id=card.dataset.match;
-       pos.set(id,{x,y:cy,card});
-       matches.push({id,card,x,y:cy,ci});
+       const y=ci===0?top+unit*(i+.5):(
+         (sourceOf(card,0)?.y??top+unit*(i*2+.5))+
+         (sourceOf(card,1)?.y??top+unit*(i*2+1.5)))/2;
+       const m={id:card.dataset.match,card,x:firstX+step*ci,y,ci};
+       pos.set(m.id,m);matches.push(m);
      });
    });
-   // 3rd-place playoff is rendered in the lower-right corner of the same bracket graphic.
-   const thirdCard=board.querySelector('.third-place-box .bracket-match[data-match="p34"]');
-   if(thirdCard){
-     const x=left+3*(colW+gap), y=height-48;
-     pos.set('p34',{x,y,card:thirdCard});
-     matches.push({id:'p34',card:thirdCard,x,y,ci:3});
-   }
-   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-   let lines='';
-   matches.forEach(m=>{
-     [...m.card.querySelectorAll('.bracket-team[data-source]')].forEach((target,side)=>{
-       const src=target.dataset.source||'', sourceId=src.replace(/-[WL]$/,'');
-       const source=pos.get(sourceId); if(!source)return;
-       const y1=source.y, y2=m.y+(side===0?-10:10);
-       const x1=source.x+colW, x2=m.x;
-       const win=source.card.querySelector('.bracket-team.winner');
-       const path=`M ${x1} ${y1} H ${x1+gap/2} V ${y2} H ${x2}`;
-       lines+=`<path class="connector ${win?'won':''}" d="${path}"/>`;
+   const renderLeaf=(x,y,name,hint,winner=false)=>{
+     nodes+=`<g class="bracket-entrant"><rect class="match-card ${winner?'winning-team':''}" x="${x}" y="${y-19}" width="${leafW}" height="38" rx="8"/>
+       ${hint?`<text class="seed-caption" x="${x+11}" y="${y-5}">${esc(hint)}</text>`:''}
+       <text class="team-name ${winner?'winner':''}" x="${x+11}" y="${y+(hint?11:4)}" ${fitted(name,leafW-22,12)}>${esc(name)}</text></g>`;
+   };
+   const scoreBadge=(x,y,score,won,lower=false)=>{
+     const badgeY=y+(lower?4:-25);
+     nodes+=`<g class="line-score"><rect class="score-bg ${score==null?'pending':''} ${won?'score-won':''}" x="${x-28}" y="${badgeY}" width="28" height="21" rx="5"/>
+     <text class="team-score" x="${x-14}" y="${badgeY+15}" text-anchor="middle">${score==null?'–':esc(score)}</text></g>`;
+   };
+   const drawMatch=(m,inputs,title)=>{
+     const r=result(m.id),w=winIndex(m.id),scores=[r.scoreA??r.insideA,r.scoreB??r.insideB];
+     inputs.forEach((input,i)=>{
+       // Each horizontal feed is the actual path of one participant.
+       // The two vertical halves meet at the midpoint, with only the winning half red.
+       path(`M ${input.x} ${input.y} H ${m.x} V ${m.y}`,w===i,'team-branch');
+       scoreBadge(m.x-9,input.y,scores[i],w===i,i===1);
      });
-   });
-   let nodes='';
+     nodes+=`<g class="match-junction" data-match-id="${esc(m.id)}"><circle cx="${m.x}" cy="${m.y}" r="3" class="junction-dot ${w!==-1?'resolved':''}"/><text class="match-title" x="${m.x+9}" y="${m.y+(rankMap[m.id]?42:17)}">${esc(title)}</text></g>`;
+   };
+   const drawRank=m=>{
+     const rank=rankMap[m.id];if(!rank)return;
+     const w=winIndex(m.id),bx=m.x+47,by=m.y,finalName=w!==-1?nameOf(m.card,w):'未確定';
+     path(`M ${m.x} ${m.y} H ${bx}`,w!==-1,'rank-path');
+     nodes+=`<g class="rank-end"><rect class="champion-box ${w===-1?'rank-pending':''}" x="${bx}" y="${by-28}" width="${rankW}" height="56" rx="10"/>
+       <text class="champion-label" x="${bx+rankW/2}" y="${by-5}" text-anchor="middle">${rank}</text>
+       <text class="champion-text" x="${bx+rankW/2}" y="${by+14}" text-anchor="middle" ${fitted(finalName,rankW-18,12)}>${esc(finalName)}</text></g>`;
+   };
    cols.forEach((col,ci)=>{
-     const x=left+ci*(colW+gap);
-     const label=col.querySelector('h4')?.textContent.trim()||`Round ${ci+1}`;
-     nodes+=`<text class="round-label" x="${x}" y="19">${esc(label)}</text>`;
+     const label=col.querySelector(':scope > h4')?.textContent.trim()||'';
+     const shortLabel=label.includes('／')?label.split('／')[0]:label;
+     nodes+=`<text class="round-label" x="${firstX+ci*step-36}" y="23" text-anchor="end">${esc(shortLabel)}</text>`;
    });
+   nodes+=`<text class="round-label" x="${left+leafW/2}" y="23" text-anchor="middle">出場チーム</text>`;
    matches.forEach(m=>{
-     const {card,x,y}=m, r=results[m.id]||{};
-     const rows=[...card.querySelectorAll('.bracket-team')];
-     const title=card.querySelector('.match-no')?.textContent.trim()||m.id;
-     const complete=r.status==='終了';
-     const scoreA=r.scoreA??r.insideA, scoreB=r.scoreB??r.insideB;
-     const name=(row,i)=>row?.dataset.teamName||row?.textContent.replace(/WIN|LOSE|DRAW|\d+人/g,'').trim()||'未定';
-     const winner=rows.findIndex(row=>row.classList.contains('winner'));
-     const score=(i)=>i===0?scoreA:scoreB;
-     const teamRow=(i)=>{
-       const row=rows[i], nm=name(row,i), sc=score(i), won=winner===i;
-       const label=complete&&winner!==-1?(won?'WIN':'LOSE'):'';
-       return `<text class="team-name ${won?'winner':''}" x="${x+7}" y="${y-3+i*19}">${esc(nm).slice(0,18)}</text>
-       ${label?`<text x="${x+colW-36}" y="${y-3+i*19}" font-size="8" font-weight="900" fill="${won?'#a33d66':'#9a8b93'}">${label}</text>`:''}
-       <rect class="score-bg ${complete&&sc!=null?'':'pending'}" x="${x+colW-24}" y="${y-16+i*19}" width="18" height="16" rx="4"/>
-       <text class="team-score" x="${x+colW-15}" y="${y-4+i*19}" text-anchor="middle">${sc!=null?esc(sc):'–'}</text>`;
-     };
-     nodes+=`<g><rect class="match-card ${complete?'finished':''}" x="${x}" y="${y-cardH/2}" width="${colW}" height="${cardH}" rx="8"/>
-       <rect class="match-head" x="${x}" y="${y-cardH/2}" width="${colW}" height="15" rx="8"/>
-       <text class="match-title" x="${x+7}" y="${y-cardH/2+11}">${esc(title)}</text>
-       ${teamRow(0)}${teamRow(1)}</g>`;
+     const rows=cardsRows(m.card),w=winIndex(m.id),inputs=rows.map((row,i)=>{
+       const source=sourceOf(m.card,i);
+       if(source)return {x:source.x,y:source.y};
+       const name=nameOf(m.card,i),y=m.y+(i===0?-leafOffset:leafOffset);
+       const hint=row.dataset.source||!row.dataset.seedRank||!TEAM_NAMES.includes(name)?'':'予選 '+row.dataset.seedRank+'位';
+       renderLeaf(left,y,name,hint.trim()==='予選'?'':hint,w===i);
+       return {x:left+leafW,y};
+     });
+     drawMatch(m,inputs,bracketLabel(m.id,m.card.querySelector(':scope > .match-no')?.textContent.trim()||m.id));
+     drawRank(m);
    });
-   const lastCol=cols[cols.length-1], finalCard=lastCol?.querySelector('.bracket-match');
-   if(finalCard){
-     const finalWinner=finalCard.querySelector('.bracket-team.winner');
-     if(finalWinner){
-       const finalName=finalWinner.dataset.teamName||finalWinner.textContent.trim();
-       const lastX=left+(cols.length-1)*(colW+gap);
-       nodes+=`<rect class="champion-box" x="${lastX+colW+6}" y="${height/2-24}" width="80" height="48" rx="9"/>
-       <text class="champion-text" x="${lastX+colW+46}" y="${height/2-4}" text-anchor="middle">優勝</text>
-       <text class="champion-text" x="${lastX+colW+46}" y="${height/2+12}" text-anchor="middle">${esc(finalName).slice(0,10)}</text>`;
-     }
+   const last=matches[matches.length-1];
+   let height=top+unit*colCards[0].length+26;
+   const width=last.x+47+rankW+left;
+   if(lower){
+     // Independent placement match: the two newly participating teams are
+     // named only at the start of this branch. No line from the main semifinals.
+     const rank=rankMap[lower.dataset.match],title=rank==='3位'?'3・4位決定戦':rank+'・'+(parseInt(rank)+1)+'位決定戦';
+     const y=height+65,x=last.x,entrantX=x-step-leafW;
+     const m={id:lower.dataset.match,card:lower,x,y};
+     nodes+=`<text class="independent-title" x="${entrantX}" y="${y-63}">${esc(title)}</text>`;
+     const inputs=[0,1].map(i=>{
+       const ey=y+(i===0?-leafOffset:leafOffset),src=cardsRows(lower)[i]?.dataset.source||'',origin=pos.get(src.replace(/-L$/,''));
+       const li=origin&&winIndex(origin.id)!==-1?1-winIndex(origin.id):-1;
+       const name=(li!==-1?nameOf(origin.card,li):null)||nameOf(lower,i);
+       renderLeaf(entrantX,ey,name,(m.id==='p34'?'準決勝':'3回戦')+(i+1)+'敗者',winIndex(m.id)===i);
+       return {x:entrantX+leafW,y:ey};
+     });
+     drawMatch(m,inputs,'');
+     drawRank(m);height=y+64;
    }
-   host.innerHTML=`<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="勝ち上がりトーナメント">${lines}${nodes}</svg>`;
+   host.innerHTML=`<div class="bracket-key"><span class="key-line"></span>勝ち上がり<span class="key-score">0</span>スコア <button class="bracket-overview-toggle" type="button" aria-pressed="${host.classList.contains('overview')}">${host.classList.contains('overview')?'拡大表示':'全体表示'}</button></div><div class="bracket-scroll" tabindex="0" aria-label="横スクロールでトーナメントを確認"><svg viewBox="0 0 ${width} ${height}" style="min-width:${width}px" role="img" aria-label="勝ち上がりトーナメント">${neutral}${red}${nodes}</svg></div>`; 
  });
 }
+
+function drawThirdPlaceBracket(){
+ const board=document.querySelector('.third-place-board'); if(!board)return;
+ const svg=board.querySelector('.third-place-lines'); if(!svg)return;
+ const box=board.getBoundingClientRect();
+ svg.setAttribute('viewBox',`0 0 ${box.width} ${box.height}`); svg.innerHTML='';
+ const entrants=[...board.querySelectorAll('.third-place-entrant')];
+ const final=board.querySelector('.third-place-final .bracket-match');
+ const winnerBox=board.querySelector('.third-place-winner');
+ if(entrants.length!==2||!final||!winnerBox)return;
+ const point=(el,side)=>{const r=el.getBoundingClientRect();return {x:(side==='right'?r.right:r.left)-box.left,y:r.top+r.height/2-box.top};};
+ const a=point(entrants[0],'right'),b=point(entrants[1],'right'),f1=point(final.querySelector('[data-side="a"]'),'left'),f2=point(final.querySelector('[data-side="b"]'),'left');
+ const trunk=Math.min(f1.x,f2.x)-22;
+ const add=(d,won=false)=>{const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',d);path.setAttribute('class',won?'bracket-line won':'bracket-line');svg.appendChild(path);};
+ const winner=final.querySelector('.bracket-team.winner');
+ add(`M ${a.x} ${a.y} H ${trunk} V ${f1.y} H ${f1.x}`,winner===final.querySelector('[data-side="a"]'));
+ add(`M ${b.x} ${b.y} H ${trunk} V ${f2.y} H ${f2.x}`,winner===final.querySelector('[data-side="b"]'));
+ const out=point(final,'right'),dest=point(winnerBox,'left'),mid=(out.x+dest.x)/2;
+ add(`M ${out.x} ${out.y} H ${mid} V ${dest.y} H ${dest.x}`,!!winner);
+ const winnerText=winnerBox.querySelector('strong');
+ if(winnerText)winnerText.textContent=winner?(winner.dataset.teamName||winner.textContent.trim()):'3位';
+}
+
+
 function drawBracketLines(board){
  const svg=board.querySelector('.bracket-lines'); if(!svg) return;
  const box=board.getBoundingClientRect();
@@ -833,14 +1260,17 @@ async function connectAndLoad(){
  if(!url){document.getElementById('connectionStatus').textContent='Apps Script URLを入力してください。';return;}
  try{
    const data=await jsonpRead(url);
-   if(data&&data.ok){results=data.results||{};connected=true;localStorage.setItem('kutaniApiUrl',url);document.getElementById('connectionStatus').textContent='接続済み。対戦表・順位表へ結果を反映しました。';updatePublic();renderAdmin();}
+   if(data&&data.ok){results=data.results||{};connected=true;connectedUrl=url;localStorage.setItem('kutaniApiUrl',url);document.getElementById('connectionStatus').textContent='接続済み。対戦表・順位表へ結果を反映しました。';updatePublic();renderAdmin();}
    else throw new Error(data?.error||'接続できませんでした');
- }catch(e){document.getElementById('connectionStatus').textContent=e.message+'。URLとウェブアプリ公開設定を確認してください。'}
+ }catch(e){connected=false;connectedUrl='';document.getElementById('connectionStatus').textContent=e.message+'。URLとウェブアプリ公開設定を確認してください。'}
 }
 async function saveResults(){
- collectAdmin();
  const url=document.getElementById('apiUrl').value.trim(),key=document.getElementById('adminKey').value;
  if(!url||!key){document.getElementById('saveStatus').textContent='Apps Script URLと運営キーを入力してください。';return;}
+ if(!connected||connectedUrl!==url){document.getElementById('saveStatus').textContent='先に結果の読み込みを行ってください。';return;}
+ collectAdmin();
+ const invalid=matchRecords.find(m=>{const r=results[m.id];return r?.status==='終了'&&(!TEAM_NAMES.includes(r.teamA)||!TEAM_NAMES.includes(r.teamB)||(r.scoreA??r.insideA)==null||(r.scoreB??r.insideB)==null||(m.phase==='bracket'&&Number(r.scoreA??r.insideA)===Number(r.scoreB??r.insideB)));});
+ if(invalid){document.getElementById('saveStatus').textContent=invalid.number+'：チーム・得点を確認してください（順位決定戦は同点不可）。';return;}
  document.getElementById('saveStatus').textContent='保存中…';
  try{
    await fetch(url+'?action=write&key='+encodeURIComponent(key),{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({results})});
@@ -907,23 +1337,32 @@ document.querySelectorAll('.bracket-team').forEach(row=>{
    refreshBrackets();
  });
 });
-document.getElementById('apiUrl').value=localStorage.getItem('kutaniApiUrl')||API_DEFAULT;
+const savedApi=localStorage.getItem('kutaniApiUrl');
+document.getElementById('apiUrl').value=(!savedApi||savedApi===PREVIOUS_API_DEFAULT)?API_DEFAULT:savedApi;
 document.getElementById('adminKey').value='';
 buildRecords();
 results={};
 
-
-renderAdmin();updatePublic();renderSchedule();renderMobileStandings();
+document.querySelectorAll('.bracket-team[data-source]').forEach(row=>{row.dataset.placeholder=row.textContent.trim();});
+document.addEventListener('click',event=>{
+ const button=event.target.closest('.bracket-overview-toggle');
+ if(button){const host=button.closest('.bracket-visual');host.classList.toggle('overview');button.textContent=host.classList.contains('overview')?'拡大表示':'全体表示';button.setAttribute('aria-pressed',String(host.classList.contains('overview')));if(host.classList.contains('overview'))host.querySelector('.bracket-scroll').scrollLeft=0;}
+});
+const league=document.getElementById('league'),leagueToggle=document.getElementById('leagueViewToggle'),scheduleList=document.getElementById('scheduleList'),scheduleToggle=document.getElementById('scheduleViewToggle');
+function toggleOverview(container,button,scrollContainer){
+ const enabled=container.classList.toggle('overview');
+ button.classList.toggle('selected',enabled);
+ button.setAttribute('aria-pressed',String(enabled));
+ button.textContent=enabled?'拡大表示':'全体表示';
+ if(scrollContainer)scrollContainer.scrollLeft=0;
+}
+leagueToggle.addEventListener('click',()=>toggleOverview(league,leagueToggle,league.querySelector('.league-matrix-wrap')));
+scheduleToggle.addEventListener('click',()=>toggleOverview(scheduleList,scheduleToggle));
+updatePublic();renderAdmin();
 if(document.getElementById('apiUrl').value) setTimeout(connectAndLoad,250);
-// 公開サイトは30秒ごとに最新結果を取得する。
-// 運営者が入力画面を開いている間は取得を止める。
-setInterval(() => {
-  if (!adminUnlocked) {
-    connectAndLoad();
-  }
-}, 30000); 
+setInterval(()=>{if(!adminUnlocked)connectAndLoad();},30000);
 if(location.hash && location.hash!=='#admin') showPanel(location.hash.slice(1),false);
-window.addEventListener('resize',()=>{document.querySelectorAll('.bracket-board').forEach(drawBracketLines);renderBracketVisuals();});
+window.addEventListener('resize',()=>{document.querySelectorAll('.bracket-board').forEach(drawBracketLines);renderBracketVisuals();drawThirdPlaceBracket();});
 window.addEventListener('load',()=>setTimeout(()=>document.querySelectorAll('.bracket-board').forEach(drawBracketLines),100));
 
 </script>
