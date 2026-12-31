@@ -2,7 +2,7 @@
 
 <html lang="ja">
 <head>
-<meta name="kutani-version" content="19">
+<meta name="kutani-version" content="20">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#522044" name="theme-color"/>
@@ -543,6 +543,17 @@ header .pill{font-size:11px;padding:3px 7px}
 .pending-rank .mobile-rank{flex-basis:34px;height:32px;font-size:15px;border-radius:7px}
 .pending-rank .mobile-stat-main>strong{font-size:15px;color:#71586c}
 @media(max-width:760px){.pending-rank .rank-state{font-size:10px}}
+
+/* Read-only live scoreboard and V point indication. */
+.live-sync-status{font-size:11px;margin:6px 0 0;color:#f3dbe7;line-height:1.5}
+.live-sync-status.sync-error{color:#ffdca7}
+#refreshResultsBtn:disabled{opacity:.65;cursor:wait}
+.schedule-score-pair{display:inline-flex;align-items:center;justify-content:flex-end;gap:3px;white-space:nowrap}
+.vpoint-score{font-size:10px;line-height:1.2;font-weight:800;color:#9d431b;background:#f8e1ca;border-radius:4px;padding:2px 3px}
+#scheduleList.overview .vpoint-score{font-size:8px;padding:1px 2px}
+.bracket-visual .line-vpoint rect{fill:#f8e1ca;stroke:#ca884b;stroke-width:1}
+.bracket-visual .line-vpoint text{fill:#8e3e1b;font-size:11px;font-weight:900}
+.bracket-key .key-vpoint{display:inline-grid;place-items:center;background:#f8e1ca;color:#8e3e1b;border-radius:4px;padding:1px 5px;font-weight:900}
 </style>
 </head>
 <body>
@@ -714,55 +725,26 @@ header .pill{font-size:11px;padding:3px 7px}
       <div class="bracket-team" data-side="b" data-source="p1316-2-L">3回戦②負</div>
     </div></div></div></div></section>
 <section class="panel" id="ranking"><h2 class="section-title">最終順位</h2><div class="card" id="final-ranking"><p class="rank-intro">順位決定戦の結果から、1位〜16位までを自動集計します。</p><div class="table-wrap"><table class="final-rank-table"><thead><tr><th>順位</th><th>チーム名</th><th>結果</th></tr></thead><tbody id="finalRankingBody"></tbody></table></div></div></section>
-<section class="panel" id="admin">
-  <h2 class="section-title">運営専用・試合結果入力</h2>
-  <div class="notice">運営スタッフ用の入力画面です。運営ログイン後にのみ表示される入力画面です。Google Apps Scriptを接続すると、入力結果を全端末のサイトへ共有できます。</div>
-  <div class="card" id="admin-setup">
-    <h3>データ連携設定</h3>
-    <label class="admin-label">Google Apps Script ウェブアプリURL</label>
-    <input id="apiUrl" class="admin-input" type="url" placeholder="https://script.google.com/macros/s/.../exec">
-    <label class="admin-label">運営キー</label>
-    <input id="adminKey" class="admin-input" type="password" placeholder="Apps Script側で設定した運営キー">
-    <div class="admin-actions"><button class="admin-btn" id="connectBtn">接続・最新データ取得</button><button class="admin-btn secondary" id="saveConfigBtn">設定を保存</button></div>
-    <p class="muted" id="connectionStatus">未接続。URLと運営キーを設定してください。</p>
-  </div>
-  <div class="card">
-    <div class="admin-toolbar">
-      <div><h3 style="margin:0">試合結果入力</h3><div class="muted">予選48試合＋順位決定トーナメント32試合</div></div>
-      <select id="adminFilter" class="admin-input compact"><option value="all">すべての試合</option><option value="prelim">予選リーグ</option><option value="bracket">決勝・順位決定戦</option><option value="done">結果入力済み</option></select>
-    </div>
-    <div id="adminMatches"></div>
-    <div class="admin-actions"><button class="admin-btn" id="saveResultsBtn">入力内容を保存</button><button class="admin-btn secondary" id="reloadResultsBtn">最新データを再取得</button></div>
-    <p class="muted" id="saveStatus">未保存の変更は「保存・対戦表・順位表に反映」を押してください。</p>
-  </div>
-  <div class="card">
-    <h3>運営メモ</h3>
-    <p class="muted">予選順位は、勝ち点 → 自チーム内野人数の合計 → 相手チーム内野人数の少なさで並べます。すべて同じ場合は大会要項に従い、キャプテンのじゃんけんで確定してください。</p>
-    <button class="admin-btn secondary" id="exportBackupBtn">結果データをバックアップ（JSON）</button>
-  </div>
-</section>
 
 </main>
-<footer><div class="wrap">第２回 九谷杯<br/>SPRING DODGEBALL CUP · 2027.04.04<div style="margin-top:14px"><button id="adminLoginBtn" type="button">運営ログイン</button></div></div></footer>
+<footer><div class="wrap">第２回 九谷杯<br/>SPRING DODGEBALL CUP · 2027.04.04<div style="margin-top:14px"><button id="refreshResultsBtn" type="button">試合結果を更新</button><div id="connectionStatus" class="live-sync-status" role="status" aria-live="polite">結果を取得しています…</div></div></div></footer>
 <script>
 
-const API_DEFAULT = "https://script.google.com/macros/s/AKfycbw2YRDdmsFKM_U0kN5HE1BznOuzEzePFHnO0_VV9HcER_OOS0nrMsTGCZZszbjBOIKv/exec";
-const PREVIOUS_API_DEFAULT = "https://script.google.com/macros/s/AKfycbw1PybubbBiHoqXfixqHwX9djwy3rqQH2X5G1OsO80iSIGYMIizBQdfOmgvout-DMEt/exec";
+const API_DEFAULT = "https://script.google.com/macros/s/AKfycbw16kq_qdYVfzD_6NMr4qGt5yA-WNA4CHVj6BXjyzCszW0UMr52fpFAF2EmltvFh8CE/exec";
 const PREVIEW_MODE = false;
 const TEAM_NAMES = ["Kutani", "白虎隊", "ORACCHA", "Plus Ultra", "RE:BOOT!", "Dandelion", "BigBlue2nd", "Regends", "NEXUS BEAT", "Re:RISE", "ガンバNEXUS", "DRAGONBALL🄬", "Rush", "甲賀流忍者火影", "Tsuruga.N.JR", "E.Z-Vision"];
 
-const DATA_KEY = "kutaniCupResultsV2";
 let matchRecords = [];
 let results = {};
-let connected = false;
-let connectedUrl = "";
-let adminUnlocked = false;
-const ADMIN_KEY_STORAGE = "kutaniAdminKey";
+let prelimRanking = [];
+let loadingResults = false;
+let lastSuccess = null;
+let lastPayload = null;
 
 
 function showPanel(id, updateHash=true){
  const target=document.getElementById(id);
- if(!target || (id==='admin' && !adminUnlocked)) return;
+ if(!target) return;
  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===id));
  document.querySelectorAll('nav button[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));
  if(updateHash) history.replaceState(null,'','#'+id);
@@ -813,47 +795,6 @@ function getBracketRecords(){
 function buildRecords(){matchRecords=[...getPrelimRecords(),...getBracketRecords()];}
 function statusFor(id){return results[id]?.status||'予定';}
 function safeText(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function renderAdmin(){
- const root=document.getElementById('adminMatches'); if(!root)return;
- const filter=document.getElementById('adminFilter').value;
- const list=matchRecords.filter(m=>{
-   const s=statusFor(m.id);
-   return filter==='all'||(filter==='prelim'&&m.phase==='prelim')||(filter==='bracket'&&m.phase==='bracket')||(filter==='done'&&s==='終了');
- });
- root.innerHTML=list.map(m=>{
-   const r=results[m.id]||{};
-   const a=TEAM_NAMES.includes(r.teamA)?r.teamA:m.a,b=TEAM_NAMES.includes(r.teamB)?r.teamB:m.b;
-   const st=r.status||'試合前';
-   return `<div class="admin-match" data-admin-match="${safeText(m.id)}">
-    <div class="admin-match-head"><b>${safeText(m.number)} ${m.phase==='prelim'?'・'+safeText(m.time)+' '+safeText(m.court):'・順位決定戦'}</b><span class="status-chip ${st==='終了'?'done':st==='試合前'?'live':''}">${safeText(st)}</span></div>
-    <div class="admin-match-grid">
-      <div class="team-name">${safeText(a)}</div>
-      <input type="number" min="0" inputmode="numeric" aria-label="A得点" class="score-a" value="${r.scoreA??''}" placeholder="－">
-      <input type="number" min="0" inputmode="numeric" aria-label="B得点" class="score-b" value="${r.scoreB??''}" placeholder="－">
-      <div class="team-name">${safeText(b)}</div>
-    </div>
-    <div class="admin-extra">
-      <label>状態<select class="match-status"><option ${st==='試合前'?'selected':''}>試合前</option><option ${st==='試合中'?'selected':''}>試合中</option><option ${st==='終了'?'selected':''}>終了</option></select></label>
-      <label>A 内野人数<input type="number" min="0" class="inside-a" value="${r.insideA??''}" placeholder="人数"></label>
-      <label>B 内野人数<input type="number" min="0" class="inside-b" value="${r.insideB??''}" placeholder="人数"></label>
-    </div>
-   </div>`;
- }).join('')||'<div class="empty">該当する試合はありません。</div>';
-}
-function collectAdmin(){
- document.querySelectorAll('[data-admin-match]').forEach(card=>{
-   const id=card.dataset.adminMatch, old=results[id]||{};
-   const vals=cls=>card.querySelector('.'+cls)?.value??'';
-   const meta=matchRecords.find(m=>m.id===id)||{};
-   const values=['score-a','score-b','inside-a','inside-b'].map(k=>vals(k)===''?null:Number(vals(k)));
-   const status=vals('match-status');
-   if(!results[id] && status==='試合前' && values.every(v=>v==null))return;
-   const a=TEAM_NAMES.includes(meta.a)?meta.a:(TEAM_NAMES.includes(old.teamA)?old.teamA:'');
-   const b=TEAM_NAMES.includes(meta.b)?meta.b:(TEAM_NAMES.includes(old.teamB)?old.teamB:'');
-   results[id]={...old,teamA:a,teamB:b,scoreA:values[0],scoreB:values[1],status,insideA:values[2],insideB:values[3]};
- });
-}
-
 function syncBracketNames(){
  matchRecords.filter(m=>m.phase==='bracket').forEach(m=>{
    const card=document.querySelector('.bracket-match[data-match="'+m.id+'"]');
@@ -882,10 +823,11 @@ function matchResultView(rec,court){
  const countA=r.insideA??r.scoreA, countB=r.insideB??r.scoreB;
  const team=(name,side)=>{
    const won=complete&&winner===side,lost=complete&&winner!==-1&&winner!==side;
-   const n=side===0?countA:countB;
+   const n=side===0?countA:countB, v=complete?(side===0?r.vA:r.vB):null;
+   const vLabel=v==null?'':`<span class="vpoint-score" title="Vポイント開始時">${side===0?'v'+safeText(v):safeText(v)+'v'}</span>`;
    return `<div class="schedule-team ${won?'is-winner':''} ${lost?'is-loser':''}">
      <div class="schedule-team-info"><strong>${safeText(name)}</strong>${complete?`<span class="outcome">${won?'WIN':lost?'LOSE':'DRAW'}</span>`:''}</div>
-     <span class="inside-count ${n==null?'pending':''}">${n==null?'—':safeText(n)}</span>
+     <span class="schedule-score-pair ${v==null?'':'has-vpoint'}">${side===0?vLabel:''}<span class="inside-count ${n==null?'pending':''}">${n==null?'—':safeText(n)}</span>${side===1?vLabel:''}</span>
    </div>`;
  };
  return `<article class="court-result court-${court}" aria-label="${court==='a'?'Aコート':'Bコート'}">
@@ -919,6 +861,9 @@ function prelimComplete(){
      Number.isFinite(Number(a)) && Number.isFinite(Number(b)) && Number(a)>=0 && Number(b)>=0;
  });
 }
+function prelimRankReady(){
+ return prelimComplete() && prelimRanking.length===16 && new Set(prelimRanking).size===16 && prelimRanking.every(team=>TEAM_NAMES.includes(team));
+}
 function renderMobileStandings(){
  const teams=[...document.querySelectorAll('#guidelines .team-list tbody tr')].map(tr=>tr.children[1].textContent.trim());
  const stats=Object.fromEntries(teams.map(t=>[t,{w:0,l:0,d:0,pts:0,own:0,opp:0}]));
@@ -933,9 +878,9 @@ function renderMobileStandings(){
    else if(sa<sb){stats[b].w++;stats[a].l++;stats[b].pts+=2;}
    else{stats[a].d++;stats[b].d++;stats[a].pts++;stats[b].pts++;}
  });
- const sorted=[...teams].sort((a,b)=>stats[b].pts-stats[a].pts||stats[b].own-stats[a].own||stats[a].opp-stats[b].opp);
+ const sorted=prelimRankReady()?prelimRanking:[];
  const stand=document.getElementById('standingsMobileResults');
- if(stand&&!prelimComplete()){
+ if(stand&&!prelimRankReady()){
    stand.innerHTML=teams.map((_,i)=>`<article class="mobile-stat-card pending-rank"><div class="mobile-rank">${i+1}<small>位</small></div><div class="mobile-stat-main"><strong>-</strong></div><span class="rank-state">未確定</span></article>`).join('');
    return;
  }
@@ -1025,13 +970,13 @@ function renderLeagueAndStandings(){
    else if(sa<sb){stats[b].w++;stats[a].l++;stats[b].pts+=2;}
    else{stats[a].d++;stats[b].d++;stats[a].pts++;stats[b].pts++;}
  });
- const sorted=[...teams].sort((a,b)=>stats[b].pts-stats[a].pts||stats[b].own-stats[a].own||stats[a].opp-stats[b].opp);
- const allDone=prelimComplete();
- refreshFirstRoundTeams(allDone?sorted:[]);
- document.getElementById('prelimRankStatus').textContent=allDone?'全予選試合終了':'予選全48試合の終了後に順位を表示します。';
+ const sorted=prelimRankReady()?prelimRanking:[];
+ const allDone=prelimRankReady();
+ refreshFirstRoundTeams(sorted);
+ document.getElementById('prelimRankStatus').textContent=allDone?'予選順位確定':prelimComplete()?'全予選終了・じゃんけん等の順位確定待ち':'予選全48試合の終了後に順位を表示します。';
  const body=document.querySelector('#standings tbody');
  if(body){
-   body.innerHTML=!allDone?teams.map((_,i)=>`<tr><td>${i+1}</td>${'<td>-</td>'.repeat(7)}</tr>`).join(''):sorted.map((t,i)=>{const prev=sorted[i-1],same=prev&&stats[prev].pts===stats[t].pts&&stats[prev].own===stats[t].own&&stats[prev].opp===stats[t].opp;return `<tr><td>${same?'同率':i+1}</td><td>${safeText(t)}</td><td>${stats[t].w}</td><td>${stats[t].l}</td><td>${stats[t].d}</td><td>${stats[t].pts}</td><td>${stats[t].own}</td><td>${stats[t].opp}</td></tr>`;}).join('');
+   body.innerHTML=!allDone?teams.map((_,i)=>`<tr><td>${i+1}</td>${'<td>-</td>'.repeat(7)}</tr>`).join(''):sorted.map((t,i)=>{return `<tr><td>${i+1}</td><td>${safeText(t)}</td><td>${stats[t].w}</td><td>${stats[t].l}</td><td>${stats[t].d}</td><td>${stats[t].pts}</td><td>${stats[t].own}</td><td>${stats[t].opp}</td></tr>`;}).join('');
  }
  // Render a complete 16-team round-robin-style matrix grid; only scheduled pairings are marked.
  const matrix=document.querySelector('#league .matrix');
@@ -1141,10 +1086,11 @@ function renderBracketVisuals(){
        ${hint?`<text class="seed-caption" x="${x+11}" y="${y-5}">${esc(hint)}</text>`:''}
        <text class="team-name ${winner?'winner':''}" x="${x+11}" y="${y+(hint?11:4)}" ${fitted(name,leafW-22,12)}>${esc(name)}</text></g>`;
    };
-   const scoreBadge=(x,y,score,won,lower=false)=>{
+   const scoreBadge=(x,y,score,won,lower=false,v=null)=>{
      const badgeY=y+(lower?4:-25);
      nodes+=`<g class="line-score"><rect class="score-bg ${score==null?'pending':''} ${won?'score-won':''}" x="${x-28}" y="${badgeY}" width="28" height="21" rx="5"/>
      <text class="team-score" x="${x-14}" y="${badgeY+15}" text-anchor="middle">${score==null?'–':esc(score)}</text></g>`;
+     if(v!=null)nodes+=`<g class="line-vpoint"><rect x="${x-59}" y="${badgeY}" width="28" height="21" rx="5"/><text x="${x-45}" y="${badgeY+15}" text-anchor="middle">${lower?esc(v)+'v':'v'+esc(v)}</text></g>`;
    };
    const drawMatch=(m,inputs,title)=>{
      const r=result(m.id),w=winIndex(m.id),scores=[r.scoreA??r.insideA,r.scoreB??r.insideB];
@@ -1152,7 +1098,7 @@ function renderBracketVisuals(){
        // Each horizontal feed is the actual path of one participant.
        // The two vertical halves meet at the midpoint, with only the winning half red.
        path(`M ${input.x} ${input.y} H ${m.x} V ${m.y}`,w===i,'team-branch');
-       scoreBadge(m.x-9,input.y,scores[i],w===i,i===1);
+       scoreBadge(m.x-9,input.y,scores[i],w===i,i===1,r.status==='終了'?(i===0?r.vA:r.vB):null);
      });
      nodes+=`<g class="match-junction" data-match-id="${esc(m.id)}"><circle cx="${m.x}" cy="${m.y}" r="3" class="junction-dot ${w!==-1?'resolved':''}"/><text class="match-title" x="${m.x+9}" y="${m.y+(rankMap[m.id]?42:17)}">${esc(title)}</text></g>`;
    };
@@ -1202,7 +1148,9 @@ function renderBracketVisuals(){
      drawMatch(m,inputs,'');
      drawRank(m);height=y+64;
    }
-   host.innerHTML=`<div class="bracket-key"><span class="key-line"></span>勝ち上がり<span class="key-score">0</span>スコア <button class="bracket-overview-toggle" type="button" aria-pressed="${host.classList.contains('overview')}">${host.classList.contains('overview')?'拡大表示':'全体表示'}</button></div><div class="bracket-scroll" tabindex="0" aria-label="横スクロールでトーナメントを確認"><svg viewBox="0 0 ${width} ${height}" style="min-width:${width}px" role="img" aria-label="勝ち上がりトーナメント">${neutral}${red}${nodes}</svg></div>`; 
+   const savedScroll=host.querySelector(".bracket-scroll")?.scrollLeft||0;
+   host.innerHTML=`<div class="bracket-key"><span class="key-line"></span>勝ち上がり<span class="key-score">0</span>スコア <span class="key-vpoint">v</span> Vポイント <button class="bracket-overview-toggle" type="button" aria-pressed="${host.classList.contains('overview')}">${host.classList.contains('overview')?'拡大表示':'全体表示'}</button></div><div class="bracket-scroll" tabindex="0" aria-label="横スクロールでトーナメントを確認"><svg viewBox="0 0 ${width} ${height}" style="min-width:${width}px" role="img" aria-label="勝ち上がりトーナメント">${neutral}${red}${nodes}</svg></div>`;
+   if(!host.classList.contains("overview"))host.querySelector(".bracket-scroll").scrollLeft=savedScroll;
  });
 }
 
@@ -1247,7 +1195,7 @@ function drawBracketLines(board){
 function jsonpRead(url){
  return new Promise((resolve,reject)=>{
    const cb='kutaniCb'+Date.now()+Math.floor(Math.random()*1000);
-   const script=document.createElement('script'); const timer=setTimeout(()=>{cleanup();reject(new Error('読み込みがタイムアウトしました'));},12000);
+   const script=document.createElement('script'); const timer=setTimeout(()=>{cleanup();reject(new Error('読み込みがタイムアウトしました'));},25000);
    function cleanup(){clearTimeout(timer);delete window[cb];script.remove();}
    window[cb]=data=>{cleanup();resolve(data);};
    script.onerror=()=>{cleanup();reject(new Error('データ取得に失敗しました'));};
@@ -1255,91 +1203,41 @@ function jsonpRead(url){
    document.body.appendChild(script);
  });
 }
-async function connectAndLoad(){
- const url=document.getElementById('apiUrl').value.trim();
- if(!url){document.getElementById('connectionStatus').textContent='Apps Script URLを入力してください。';return;}
- try{
-   const data=await jsonpRead(url);
-   if(data&&data.ok){results=data.results||{};connected=true;connectedUrl=url;localStorage.setItem('kutaniApiUrl',url);document.getElementById('connectionStatus').textContent='接続済み。対戦表・順位表へ結果を反映しました。';updatePublic();renderAdmin();}
-   else throw new Error(data?.error||'接続できませんでした');
- }catch(e){connected=false;connectedUrl='';document.getElementById('connectionStatus').textContent=e.message+'。URLとウェブアプリ公開設定を確認してください。'}
-}
-async function saveResults(){
- const url=document.getElementById('apiUrl').value.trim(),key=document.getElementById('adminKey').value;
- if(!url||!key){document.getElementById('saveStatus').textContent='Apps Script URLと運営キーを入力してください。';return;}
- if(!connected||connectedUrl!==url){document.getElementById('saveStatus').textContent='先に結果の読み込みを行ってください。';return;}
- collectAdmin();
- const invalid=matchRecords.find(m=>{const r=results[m.id];return r?.status==='終了'&&(!TEAM_NAMES.includes(r.teamA)||!TEAM_NAMES.includes(r.teamB)||(r.scoreA??r.insideA)==null||(r.scoreB??r.insideB)==null||(m.phase==='bracket'&&Number(r.scoreA??r.insideA)===Number(r.scoreB??r.insideB)));});
- if(invalid){document.getElementById('saveStatus').textContent=invalid.number+'：チーム・得点を確認してください（順位決定戦は同点不可）。';return;}
- document.getElementById('saveStatus').textContent='保存中…';
- try{
-   await fetch(url+'?action=write&key='+encodeURIComponent(key),{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({results})});
-   localStorage.setItem(DATA_KEY,JSON.stringify(results));
-   document.getElementById('saveStatus').textContent='保存リクエストを送信しました。対戦表・順位表に反映されます。';
-   setTimeout(connectAndLoad,1800);
- }catch(e){document.getElementById('saveStatus').textContent='保存に失敗しました：'+e.message;}
-}
-function saveLocalConfig(){
- localStorage.setItem('kutaniApiUrl',document.getElementById('apiUrl').value.trim());
- localStorage.setItem('kutaniAdminKey',document.getElementById('adminKey').value);
- document.getElementById('connectionStatus').textContent='このブラウザに設定を保存しました。';
-}
-function exportBackup(){
- collectAdmin();
- const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),results},null,2)],{type:'application/json'});
- const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='kutani-cup-results-backup.json';a.click();URL.revokeObjectURL(a.href);
-}
-
-function unlockAdmin(){
- const saved=localStorage.getItem(ADMIN_KEY_STORAGE)||'';
- const key=prompt('運営キーを入力してください。');
- if(key===null)return;
- if(!key.trim()){alert('運営キーを入力してください。');return;}
- // Key is verified by the Apps Script API when saving; only the local operator browser stores it.
- localStorage.setItem(ADMIN_KEY_STORAGE,key.trim());
- adminUnlocked=true;
- let nav=document.getElementById('adminNav');
- if(!nav){
-   nav=document.createElement('button');nav.id='adminNav';nav.dataset.tab='admin';nav.textContent='運営入力';
-   document.querySelector('nav').appendChild(nav);
+function validatedPayload(data){
+ if(!data || data.ok!==true || !data.results || typeof data.results!=='object' || Array.isArray(data.results))throw new Error('試合結果データを確認できません');
+ const cleaned={};
+ const validScore=n=>Number.isInteger(n)&&n>=0;
+ for(const m of matchRecords){
+   const r=data.results[m.id];
+   if(!r||r.status!=='終了')continue;
+   if(!TEAM_NAMES.includes(r.teamA)||!TEAM_NAMES.includes(r.teamB)||r.teamA===r.teamB||!validScore(r.scoreA)||!validScore(r.scoreB))continue;
+   if(m.phase==='prelim'&&(r.teamA!==m.a||r.teamB!==m.b))continue;
+   if(m.phase==='bracket'&&r.scoreA===r.scoreB)continue;
+   const useV=m.phase==='bracket'&&validScore(r.vA)&&validScore(r.vB)&&r.vA===r.vB;
+   cleaned[m.id]={teamA:r.teamA,teamB:r.teamB,scoreA:r.scoreA,scoreB:r.scoreB,insideA:r.scoreA,insideB:r.scoreB,vA:useV?r.vA:null,vB:useV?r.vB:null,status:'終了'};
  }
- nav.classList.add('unlocked');
- const panel=document.getElementById('admin');panel.classList.add('unlocked');
- document.getElementById('adminKey').value=key.trim();
- showPanel('admin');
+ const rank=Array.isArray(data.prelimRanking)?data.prelimRanking:[];
+ return {results:cleaned,prelimRanking:rank.length===16&&new Set(rank).size===16&&rank.every(t=>TEAM_NAMES.includes(t))?rank:[]};
 }
-function lockAdmin(){
- adminUnlocked=false;
- document.getElementById('admin')?.classList.remove('unlocked');
- document.getElementById('adminNav')?.remove();
- showPanel('guidelines');
+async function connectAndLoad(){
+ if(loadingResults)return;
+ loadingResults=true;
+ const status=document.getElementById('connectionStatus'),button=document.getElementById('refreshResultsBtn');
+ if(button)button.disabled=true;
+ if(!lastSuccess)status.textContent='結果を取得しています…';
+ try{
+   const data=validatedPayload(await jsonpRead(API_DEFAULT));
+   const fingerprint=JSON.stringify(data);
+   if(lastPayload!==fingerprint){results=data.results;prelimRanking=data.prelimRanking;updatePublic();lastPayload=fingerprint;}
+   lastSuccess=new Date();
+   status.textContent='自動更新中 ・ '+lastSuccess.toLocaleTimeString('ja-JP',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit',second:'2-digit'})+' 更新';
+   status.classList.remove('sync-error');
+ }catch(error){
+   status.textContent=lastSuccess?'結果の再取得に失敗しました（前回の結果を表示）':'結果を取得できません。再読み込みしてください。';
+   status.classList.add('sync-error');
+ }finally{loadingResults=false;if(button)button.disabled=false;}
 }
-document.getElementById('adminLoginBtn')?.addEventListener('click',unlockAdmin);
-
-document.getElementById('connectBtn').addEventListener('click',connectAndLoad);
-document.getElementById('saveConfigBtn').addEventListener('click',saveLocalConfig);
-document.getElementById('saveResultsBtn').addEventListener('click',saveResults);
-document.getElementById('reloadResultsBtn').addEventListener('click',connectAndLoad);
-document.getElementById('exportBackupBtn').addEventListener('click',exportBackup);
-document.getElementById('adminFilter').addEventListener('change',renderAdmin);
-document.querySelectorAll('.bracket-team').forEach(row=>{
- row.addEventListener('click',()=>{
-   // 公開画面での誤操作を避け、運営入力画面でスコアがない場合のみ手動補助。
-   if(!document.getElementById('admin').classList.contains('active'))return;
-   const card=row.closest('.bracket-match'); if(!card)return;
-   card.querySelectorAll('.bracket-team').forEach(x=>x.classList.remove('winner'));
-   row.classList.add('winner');card.classList.add('has-winner');
-   const rows=[...card.querySelectorAll('.bracket-team')];
-   results[card.dataset.match]=results[card.dataset.match]||{};
-   results[card.dataset.match].status='終了';
-   results[card.dataset.match].scoreA=rows[0]===row?1:0;
-   results[card.dataset.match].scoreB=rows[1]===row?1:0;
-   refreshBrackets();
- });
-});
-const savedApi=localStorage.getItem('kutaniApiUrl');
-document.getElementById('apiUrl').value=(!savedApi||savedApi===PREVIOUS_API_DEFAULT)?API_DEFAULT:savedApi;
-document.getElementById('adminKey').value='';
+document.getElementById('refreshResultsBtn').addEventListener('click',connectAndLoad);
 buildRecords();
 results={};
 
@@ -1358,10 +1256,11 @@ function toggleOverview(container,button,scrollContainer){
 }
 leagueToggle.addEventListener('click',()=>toggleOverview(league,leagueToggle,league.querySelector('.league-matrix-wrap')));
 scheduleToggle.addEventListener('click',()=>toggleOverview(scheduleList,scheduleToggle));
-updatePublic();renderAdmin();
-if(document.getElementById('apiUrl').value) setTimeout(connectAndLoad,250);
-setInterval(()=>{if(!adminUnlocked)connectAndLoad();},30000);
-if(location.hash && location.hash!=='#admin') showPanel(location.hash.slice(1),false);
+updatePublic();
+setTimeout(connectAndLoad,100);
+setInterval(()=>{if(!document.hidden)connectAndLoad();},30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)connectAndLoad();});
+if(location.hash) showPanel(location.hash.slice(1),false);
 window.addEventListener('resize',()=>{document.querySelectorAll('.bracket-board').forEach(drawBracketLines);renderBracketVisuals();drawThirdPlaceBracket();});
 window.addEventListener('load',()=>setTimeout(()=>document.querySelectorAll('.bracket-board').forEach(drawBracketLines),100));
 
